@@ -9,6 +9,7 @@
 
    examples
    api
+   ClosedFormRowSolver
    glossary
    bibliography
 
