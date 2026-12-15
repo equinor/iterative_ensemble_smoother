@@ -63,8 +63,8 @@ def reverse_cholesky(
     >>> A.setdiag(10)
     >>> C, permutation_idx = reverse_cholesky(A)
     >>> diff = C.T @ C - A[np.ix_(permutation_idx, permutation_idx)]
-    >>> float(np.mean(np.abs(diff)))
-    9.7705...e-17
+    >>> np.allclose(diff.toarray(), 0, atol=1e-14)
+    True
 
     Or, equivalently (C @ P).T @ (C @ P) = A.
     Here P acts on the right, so we must use its inverse:
@@ -74,21 +74,21 @@ def reverse_cholesky(
 
     >>> F = C[:, inverse_perm]
     >>> diff = F.T @ F - A
-    >>> float(np.mean(np.abs(diff)))
-    9.7705...e-17
+    >>> np.allclose(diff.toarray(), 0, atol=1e-14)
+    True
 
     The usage of the permutation index (expressing the matrix P), follows the
     convention established by standard Cholesky. This function is a thin
     wrapper around this kind of code (but this function computes C, not L):
 
-    >>> from sksparse.cholmod import cholesky
+    >>> from iterative_ensemble_smoother.enif_cholmod import cholesky
     >>> factor = cholesky(A)
     >>> L, permutation_idx = factor.L(), factor.P()
     >>> diff = L @ L.T - A[np.ix_(permutation_idx, permutation_idx)]
-    >>> float(np.mean(np.abs(diff)))
-    1.3323...e-16
+    >>> np.allclose(diff.toarray(), 0, atol=1e-14)
+    True
     """
-    from sksparse.cholmod import cholesky  # noqa: PLC0415
+    from .enif_cholmod import cholesky  # noqa: PLC0415
 
     cholesky_factor = cholesky(A, *args, **kwargs)
     L = cholesky_factor.L()
