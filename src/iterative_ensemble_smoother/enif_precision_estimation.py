@@ -236,15 +236,14 @@ def reverse_maxmin_ordering(
         selected[i] = True
         not_selected.remove(i)
         ordering_idx.append(i)
+        children.setdefault(i, [])
 
         # ---- choose parent k (Alg. C.1 lines 28-29) ----------------
         k = i0
         distik = np.inf
         for j in parents[i]:
             dij = _manhattan(xi, coords[j])
-            if ((j == i0) or (dij + rho * li <= rho * min(dist[j], l_trunc))) and (
-                dij < distik
-            ):
+            if (dij + rho * li <= rho * min(dist[j], l_trunc)) and (dij < distik):
                 distik = dij
                 k = j
 
@@ -280,8 +279,6 @@ def reverse_maxmin_ordering(
 
         # ---- truncation test (lines 42-49) ----
         if l_trunc == np.inf:
-            # Retain diagonal-only rows without scanning any distances.
-            children.setdefault(i, [])
             continue
 
         cond = True
