@@ -31,6 +31,18 @@ The package also supports two methods of localization: correlation-based (`Adapt
 pip install iterative_ensemble_smoother
 ```
 
+The Linux (manylinux 2.28, x86-64 and ARM64) and macOS (Apple Silicon,
+macOS 26 or later) CPython wheels include CHOLMOD for EnIF's sparse Cholesky
+solver and full precision estimation. No system SuiteSparse installation is
+needed for these wheels.
+
+The wheels use their bundled CHOLMOD even if `scikit-sparse` is installed.
+On Linux, CHOLMOD falls back to AMD when METIS ordering is requested. This
+can change full precision estimates compared with a METIS-enabled build.
+
+For source installations and the pure Python wheel, install the SuiteSparse
+development libraries and use `pip install 'iterative_ensemble_smoother[sparse]'`
+to enable these features. Other solvers do not require SuiteSparse.
 
 If you want to do development, we use uv to have one synchronized development
 environment for all packages. See [installing uv](https://docs.astral.sh/uv/getting-started/installation/). We recommend

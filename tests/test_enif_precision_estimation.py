@@ -184,7 +184,7 @@ def test_precision_cholesky_roundtrip(seed):
     Graph_u = nx.from_scipy_sparse_array(sp.sparse.csc_array(G_matrix))
 
     Cov = np.linalg.inv(Prec)
-    U = rng.multivariate_normal(mean=np.zeros(n), cov=Cov, size=99)
+    U = rng.multivariate_normal(mean=np.zeros(n), cov=Cov, size=99, method="cholesky")
 
     # Estimate precision using known structure
     Prec_est = precest.fit_precision_cholesky(

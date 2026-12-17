@@ -2,8 +2,8 @@
 Purpose
 =======
 
-**iterative_ensemble_smoother** is an open-source, pure python,
-and object-oriented library that provides
+**iterative_ensemble_smoother** is an open-source, object-oriented
+Python library that provides
 a user friendly implementation of history matching algorithms.
 
 The following functionalities are directly provided on module-level.
