@@ -970,8 +970,7 @@ doc = [
     { name = "docutils" },
     { name = "ipykernel" },
     { name = "ipywidgets" },
-    { name = "jinja2", version = "3.0.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
-    { name = "jinja2", version = "3.1.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
+    { name = "jinja2" },
     { name = "jupyter-sphinx", version = "0.4.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
     { name = "jupyter-sphinx", version = "0.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
     { name = "jupytext", version = "1.11.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
@@ -981,7 +980,7 @@ doc = [
     { name = "myst-nb", version = "0.8.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
     { name = "myst-nb", version = "1.4.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
     { name = "nbconvert" },
-    { name = "numpydoc", version = "1.2.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
+    { name = "numpydoc", version = "1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
     { name = "numpydoc", version = "1.11.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
     { name = "p-tqdm" },
     { name = "pandas" },
@@ -1055,33 +1054,8 @@ wheels = [
 
 [[package]]
 name = "jinja2"
-version = "3.0.3"
-source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version < '3.13' and sys_platform == 'win32'",
-    "python_full_version < '3.13' and sys_platform == 'emscripten'",
-    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-]
-dependencies = [
-    { name = "markupsafe" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/91/a5/429efc6246119e1e3fbf562c00187d04e83e54619249eb732bb423efa6c6/Jinja2-3.0.3.tar.gz", hash = "sha256:611bb273cd68f3b993fabdc4064fc858c5b47a973cb5aa7999ec1ba405c87cd7", size = 269196, upload-time = "2021-11-09T20:27:29.541Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/20/9a/e5d9ec41927401e41aea8af6d16e78b5e612bca4699d417f646a9610a076/Jinja2-3.0.3-py3-none-any.whl", hash = "sha256:077ce6014f7b40d03b47d1f1ca4b0fc8328a692bd284016f806ed0eaca390ad8", size = 133630, upload-time = "2021-11-09T20:27:27.116Z" },
-]
-
-[[package]]
-name = "jinja2"
 version = "3.1.6"
 source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.14' and sys_platform == 'win32'",
-    "python_full_version >= '3.14' and sys_platform == 'emscripten'",
-    "python_full_version >= '3.14' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-]
 dependencies = [
     { name = "markupsafe" },
 ]
@@ -1278,7 +1252,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
     { name = "argon2-cffi" },
-    { name = "jinja2", version = "3.0.3", source = { registry = "https://pypi.org/simple" } },
+    { name = "jinja2" },
     { name = "jupyter-client" },
     { name = "jupyter-core" },
     { name = "jupyter-events" },
@@ -1936,7 +1910,7 @@ resolution-markers = [
     "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
-    { name = "jinja2", version = "3.0.3", source = { registry = "https://pypi.org/simple" } },
+    { name = "jinja2" },
     { name = "rich", version = "13.1.0", source = { registry = "https://pypi.org/simple" } },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d4/28/41748b83b7db03d9e3d25c19e48851af62505ba88100d1e25fc3b7d36027/memray-1.10.0.tar.gz", hash = "sha256:38322e052b882790993412f1840517a51818aa55c47037f69915b2007f2c4cee", size = 1053281, upload-time = "2023-10-05T16:25:12.252Z" }
@@ -1962,7 +1936,7 @@ resolution-markers = [
     "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
-    { name = "jinja2", version = "3.1.6", source = { registry = "https://pypi.org/simple" } },
+    { name = "jinja2" },
     { name = "rich", version = "15.0.0", source = { registry = "https://pypi.org/simple" } },
     { name = "textual" },
 ]
@@ -2141,7 +2115,7 @@ resolution-markers = [
 ]
 dependencies = [
     { name = "docutils" },
-    { name = "jinja2", version = "3.0.3", source = { registry = "https://pypi.org/simple" } },
+    { name = "jinja2" },
     { name = "markdown-it-py", version = "0.6.2", source = { registry = "https://pypi.org/simple" } },
     { name = "mdit-py-plugins", version = "0.2.6", source = { registry = "https://pypi.org/simple" } },
     { name = "pyyaml" },
@@ -2166,7 +2140,7 @@ resolution-markers = [
 ]
 dependencies = [
     { name = "docutils" },
-    { name = "jinja2", version = "3.1.6", source = { registry = "https://pypi.org/simple" } },
+    { name = "jinja2" },
     { name = "markdown-it-py", version = "4.3.0", source = { registry = "https://pypi.org/simple" } },
     { name = "mdit-py-plugins", version = "0.7.0", source = { registry = "https://pypi.org/simple" } },
     { name = "pyyaml" },
@@ -2208,8 +2182,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beautifulsoup4" },
     { name = "defusedxml" },
-    { name = "jinja2", version = "3.0.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
-    { name = "jinja2", version = "3.1.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
+    { name = "jinja2" },
     { name = "jupyter-core" },
     { name = "jupyterlab-pygments" },
     { name = "markupsafe" },
@@ -2234,7 +2207,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "colorama" },
     { name = "gitpython" },
-    { name = "jinja2", version = "3.0.3", source = { registry = "https://pypi.org/simple" } },
+    { name = "jinja2" },
     { name = "jupyter-server" },
     { name = "nbformat" },
     { name = "pygments" },
@@ -2342,7 +2315,7 @@ wheels = [
 
 [[package]]
 name = "numpydoc"
-version = "1.2.1"
+version = "1.2"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version < '3.13' and sys_platform == 'win32'",
@@ -2350,12 +2323,12 @@ resolution-markers = [
     "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
-    { name = "jinja2", version = "3.0.3", source = { registry = "https://pypi.org/simple" } },
+    { name = "jinja2" },
     { name = "sphinx", version = "2.4.4", source = { registry = "https://pypi.org/simple" } },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9c/8f/ebc93df00a70b2ee298a2e67138d54adfb1ae5a3fb267d6d1f9b9c99293e/numpydoc-1.2.1.tar.gz", hash = "sha256:7ce826ed0d54c3fdc9097992a8d73a4d459dc468611351c68e444fec44a45af6", size = 70350, upload-time = "2022-03-29T22:58:09.067Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2d/1d/a8460a9169a1c3f476692b37e76711abf200ef3bf885ad885a42ca551b22/numpydoc-1.2.tar.gz", hash = "sha256:0cec233740c6b125913005d16e8a9996e060528afcb8b7cad3f2706629dfd6f7", size = 69659, upload-time = "2022-01-24T18:40:03.398Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fb/2c/b8ea78c28367808278e6a61885384dce4157e700db4aac655f7c2e509a08/numpydoc-1.2.1-py3-none-any.whl", hash = "sha256:2d317df5fd9404a5199bb993c1b6627436b2804582d2775bf9ccf3c5912ebe99", size = 51435, upload-time = "2022-03-29T22:58:07.078Z" },
+    { url = "https://files.pythonhosted.org/packages/61/25/499ff2b2b73c79de971f9dbafe5f188b751c834d9565b123f484b7247fba/numpydoc-1.2-py3-none-any.whl", hash = "sha256:3ecbb9feae080031714b63128912988ebdfd4c582a085d25b8d9f7ac23c2d9ef", size = 51078, upload-time = "2022-01-24T18:40:01.329Z" },
 ]
 
 [[package]]
@@ -2752,7 +2725,7 @@ dependencies = [
     { name = "babel" },
     { name = "beautifulsoup4" },
     { name = "docutils" },
-    { name = "jinja2", version = "3.1.6", source = { registry = "https://pypi.org/simple" } },
+    { name = "jinja2" },
     { name = "pygments" },
     { name = "requests" },
     { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" } },
@@ -3374,7 +3347,7 @@ dependencies = [
     { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "docutils" },
     { name = "imagesize" },
-    { name = "jinja2", version = "3.0.3", source = { registry = "https://pypi.org/simple" } },
+    { name = "jinja2" },
     { name = "packaging" },
     { name = "pygments" },
     { name = "requests" },
@@ -3410,7 +3383,7 @@ dependencies = [
     { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "docutils" },
     { name = "imagesize" },
-    { name = "jinja2", version = "3.1.6", source = { registry = "https://pypi.org/simple" } },
+    { name = "jinja2" },
     { name = "packaging" },
     { name = "pygments" },
     { name = "requests" },
