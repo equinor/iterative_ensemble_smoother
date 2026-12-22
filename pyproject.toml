@@ -38,7 +38,7 @@ text = "GPL-3.0"
 
 [project.optional-dependencies]
 doc = [
-    "sphinx",
+    "sphinx >= 9",
     "setuptools",
     "docutils",
     "pydata_sphinx_theme",
