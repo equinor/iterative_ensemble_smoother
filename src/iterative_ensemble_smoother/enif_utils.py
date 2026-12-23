@@ -79,7 +79,7 @@ class SPDSolver:
 
         # Depending on the solver, we keep different state
         if self.solver == "cholesky":
-            from sksparse.cholmod import cholesky  # noqa: PLC0415
+            from .enif_cholmod import cholesky  # noqa: PLC0415
 
             # ordering_method: one of "natural", "amd", "metis",
             # "nesdis", "colamd", "default" and "best".
@@ -116,7 +116,7 @@ class SPDSolver:
     ) -> None:
         """Add H.T @ Prec_eps_r @ H to the left-hand side of the equation."""
         if self.solver == "cholesky":
-            from sksparse.cholmod import cholesky  # noqa: PLC0415
+            from .enif_cholmod import cholesky  # noqa: PLC0415
 
             # Update the cholesky factorization of the LHS, adding C @ C.T.
             # Let L @ L.T = Prec_eps_r, then H.T @ Prec_eps_r @ H =

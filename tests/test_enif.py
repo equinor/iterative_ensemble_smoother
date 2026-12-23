@@ -14,8 +14,11 @@ from iterative_ensemble_smoother.esmda import ESMDA
 
 
 class TestEnIF:
+    @pytest.mark.parametrize(
+        "solver", ["dense", pytest.param("cholesky", marks=pytest.mark.suitesparse)]
+    )
     @pytest.mark.parametrize("seed", range(9))
-    def test_against_ESMDA(self, seed):
+    def test_against_ESMDA(self, seed, solver):
         rng = np.random.default_rng(seed)
 
         # (parameters, responses, realizations)
@@ -42,7 +45,7 @@ class TestEnIF:
             parameter_precision=Lambda_x,
             alpha=1,
             seed=seed,
-            solver="dense",
+            solver=solver,
         )
         enif.prepare_assimilation(Y=Y)
         X_enif = enif.assimilate(

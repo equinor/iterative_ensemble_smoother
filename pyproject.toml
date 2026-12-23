@@ -79,6 +79,30 @@ sparse = ["scikit-sparse==0.4.16"]
 [tool.setuptools_scm]
 write_to = "src/iterative_ensemble_smoother/_version.py"
 
+[tool.cibuildwheel]
+build = "cp3??-manylinux_{x86_64,aarch64} cp3??-macosx_arm64"
+archs = ["native"]
+build-frontend = { name = "build", args = ["--no-isolation"] }
+before-build = [
+    "python -m pip install 'setuptools>=77' setuptools-scm wheel Cython==3.3.2 'numpy>=2'",
+    "python tools/prepare_cholmod.py",
+]
+test-requires = ["pytest"]
+test-command = "python -m pytest -q -m suitesparse {project}/tests/test_enif.py {project}/tests/test_enif_precision_estimation.py"
+
+[tool.cibuildwheel.linux]
+# Match graphite-maps: EL8's CHOLMOD falls back to AMD when METIS is requested.
+manylinux-x86_64-image = "manylinux_2_28"
+manylinux-aarch64-image = "manylinux_2_28"
+before-all = "yum install -y suitesparse-devel"
+environment = { IES_SUITESPARSE_PREFIX = "/usr" }
+
+[tool.cibuildwheel.macos]
+before-all = "brew install suite-sparse"
+environment = { IES_SUITESPARSE_PREFIX = "$(brew --prefix suite-sparse)" }
+# Let delocate derive the minimum macOS version from the Homebrew libraries.
+repair-wheel-command = "env -u MACOSX_DEPLOYMENT_TARGET delocate-wheel --require-archs {delocate_archs} -w {dest_dir} {wheel}"
+
 [tool.pytest.ini_options]
 testpaths = [
     "tests"
