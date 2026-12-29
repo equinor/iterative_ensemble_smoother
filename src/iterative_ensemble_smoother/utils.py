@@ -348,7 +348,8 @@ def sample_mvnormal(
 
     # A 2D covariance matrix was passed
     if C_dd_cholesky.ndim == 2:
-        return C_dd_cholesky @ z
+        samples: npt.NDArray[np.floating] = C_dd_cholesky @ z
+        return samples
 
     # A 1D diagonal of a covariance matrix was passed
     return C_dd_cholesky.reshape(-1, 1) * z
