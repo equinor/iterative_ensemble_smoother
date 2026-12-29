@@ -205,19 +205,20 @@ class SPDSolver:
 
             return result
 
+        # Precompute Jacobi (diagonal) preconditioner once per solve:
+        # using diagonal only seems faster and better than e.g.
+        # cholesky factoring Prec_x
+        diag: npt.NDArray[np.floating] = self.first.diagonal().copy()
+        for H, Prec_eps_r in self.rest:
+            if Prec_eps_r.ndim == 1:
+                # Equivalent to: ((H.T * Prec_eps_r) @ H).diagonal()
+                diag += (Prec_eps_r[:, None] * H**2).sum(axis=0)
+            else:
+                # Equivalent to: ((H.T @ Prec_eps_r) @ H).diagonal()
+                diag += (H * (Prec_eps_r @ H)).sum(axis=0)
+
         def matvec_M(v: npt.NDArray[np.floating]) -> npt.NDArray[np.floating]:
             """Implement M ~= inv(A) without forming M."""
-            # using diagonal only seems faster and better than e.g.
-            # cholesky factoring Prec_x
-            diag: npt.NDArray[np.floating] = self.first.diagonal().copy()
-            for H, Prec_eps_r in self.rest:
-                if Prec_eps_r.ndim == 1:
-                    # Equivalent to: ((H.T * Prec_eps_r) @ H).diagonal()
-                    diag += (Prec_eps_r[:, None] * H**2).sum(axis=0)
-                else:
-                    # Equivalent to: ((H.T @ Prec_eps_r) @ H).diagonal()
-                    diag += (H * (Prec_eps_r @ H)).sum(axis=0)
-
             preconditioned: npt.NDArray[np.floating] = v / diag
             return preconditioned
 

@@ -331,7 +331,8 @@ def invert_naive(
 
     covariance = np.diag(C_D_L**2) if C_D_L.ndim == 1 else C_D_L.T @ C_D_L
     inner = delta_D @ delta_D.T + alpha * (N_e - 1) * covariance
-    return delta_D.T @ np.linalg.inv(inner)
+    result: npt.NDArray[np.floating] = delta_D.T @ np.linalg.inv(inner)
+    return result
 
 
 def invert_subspace(
