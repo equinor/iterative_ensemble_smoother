@@ -3,7 +3,25 @@ import collections
 import numpy as np
 import pytest
 
-from iterative_ensemble_smoother.utils import adjust_for_missing, groupby_rows
+from iterative_ensemble_smoother.utils import (
+    adjust_for_missing,
+    groupby_rows,
+    masked_std,
+)
+
+
+def test_adjust_for_missing_ignores_masked_nan():
+    X = np.array([[1.0, np.nan, 3.0]])
+    missing = np.array([[False, True, False]])
+    # The two available deviations are scaled by (3 - 1) / (2 - 1).
+    adjusted = adjust_for_missing(X, missing=missing)
+    np.testing.assert_allclose(adjusted, [[-2.0, 0.0, 2.0]])
+
+
+def test_masked_std_ignores_masked_nan():
+    X = np.array([[1.0, np.nan, 3.0]])
+    missing = np.array([[False, True, False]])
+    np.testing.assert_allclose(masked_std(X, missing=missing), [np.sqrt(2.0)])
 
 
 @pytest.mark.parametrize("seed", range(100))
