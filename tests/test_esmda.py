@@ -64,6 +64,51 @@ def test_ESMDA_snapshot():
     assert np.allclose(np.diag(X)[:4], expected)
 
 
+@pytest.mark.filterwarnings("error::scipy.linalg.LinAlgWarning")
+@pytest.mark.filterwarnings("error::RuntimeWarning")
+@pytest.mark.parametrize("dtype", [np.float32, np.float64])
+@pytest.mark.parametrize("diagonal", [True, False])
+def test_ESMDA_mixed_observation_units(dtype, diagonal):
+    """Changing pressure and rate units must preserve the parameter update."""
+    # Only the last member has nonzero flow, as at water breakthrough.
+    x = np.array([[-2.0, 0.0, -1.0, 3.0]])
+    y = np.array([[1.0, 3.0, 2.0, 2.0], [0.0, 0.0, 0.0, 2.0]])
+    d = np.array([2.5, 0.75])
+    draws = np.array([[0.25, -1.0, 0.75, 0.5], [-0.5, 0.25, 1.0, -0.75]])
+
+    # Cxy = [2/3, 2], Cyy = diag(2/3, 1). Solve K (Cyy + 2 R) = Cxy.
+    if diagonal:
+        lower = np.eye(2)
+        gain = np.array([[0.25, 2 / 3]])
+    else:
+        lower = np.array([[1.0, 0.0], [0.5, 1.0]])
+        gain = np.array([[1.0, 14.0]]) / 25
+    errors = lower @ draws
+    expected = x + gain @ (d[:, None] + np.sqrt(2.0) * errors - y)
+    atol = 1e-5 if dtype == np.float32 else 1e-11
+
+    # MPa to Pa and L/s to m³/s. Supply the errors before inflation.
+    for scale in (np.ones(2), np.array([1e6, 1e-3])):
+        factor = scale[:, None] * lower
+        covariance = factor @ factor.T
+        if diagonal:
+            covariance = covariance.diagonal()
+        smoother = ESMDA(
+            covariance=covariance.astype(dtype),
+            observations=(scale * d).astype(dtype),
+            alpha=2,
+        )
+        smoother.prepare_assimilation(
+            Y=(scale[:, None] * y).astype(dtype),
+            observation_perturbations=(scale[:, None] * errors).astype(dtype),
+            truncation=1.0,
+        )
+        actual = smoother.assimilate_batch(X=x.astype(dtype))
+        assert actual.dtype == dtype
+        assert actual.shape == expected.shape
+        np.testing.assert_allclose(actual, expected, rtol=0, atol=atol)
+
+
 def test_scaling_and_shifting_parameters():
     """
     Check that ESMDA is invariant under per-parameter standardization.
