@@ -202,7 +202,7 @@ def masked_std(
         raise ValueError(msg)
 
     valid = np.logical_not(missing)
-    X_masked = valid * X  # Set missing values to zero
+    X_masked = np.where(valid, X, 0.0)  # Multiplication by zero preserves NaNs
 
     # Compute mean values, taking missing into account
     X_means = np.sum(X_masked, axis=1, keepdims=True) / n_available
@@ -292,7 +292,7 @@ def adjust_for_missing(
         raise ValueError(msg)
 
     valid = np.logical_not(missing)
-    X_masked = valid * X  # Set missing values to zero
+    X_masked = np.where(valid, X, 0.0)  # Multiplication by zero preserves NaNs
     # Compute mean values, taking missing into account
     X_means = np.sum(X_masked, axis=1, keepdims=True) / n_available
 
