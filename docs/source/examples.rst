@@ -9,5 +9,6 @@ Example Usage
    Oscillator
    LinearRegression
    Adaptive
+   MissingParameters
 
 * :ref:`genindex`
