@@ -896,6 +896,43 @@ def test_zero_covariance_raises():
         ESMDA(covariance, observations)
 
 
+@pytest.mark.parametrize("dtype", [np.float32, np.float64])
+@pytest.mark.parametrize("full_covariance", [True, False])
+def test_constant_responses_preserve_members_then_allow_update(dtype, full_covariance):
+    """A flat response has zero cross covariance even with a nonzero innovation."""
+    x = np.array([[-1, -1, 1, 1]], dtype=dtype)
+    covariance = np.eye(1, dtype=dtype) if full_covariance else np.ones(1, dtype=dtype)
+    model = ESMDA(
+        covariance=covariance, observations=np.array([0.5], dtype=dtype), alpha=2
+    )
+    zeros = np.zeros_like(x)
+    model.prepare_assimilation(Y=zeros.copy(), observation_perturbations=zeros)
+    np.testing.assert_array_equal(model.assimilate_batch(X=x.copy()), x)
+
+    model.prepare_assimilation(Y=x.copy(), observation_perturbations=zeros)
+    # Sample variance 4/3 and inflated error variance 2 give a gain of 2/5.
+    np.testing.assert_allclose(
+        model.assimilate_batch(X=x.copy()), x + 0.4 * (0.5 - x), rtol=1e-6
+    )
+
+
+def test_constant_responses_with_roundoff_in_mean():
+    model = ESMDA(covariance=np.array([1e-24]), observations=np.ones(1), alpha=1)
+    x = np.arange(3.0)[None, :]
+    model.prepare_assimilation(
+        Y=np.full_like(x, 0.1), observation_perturbations=np.zeros_like(x)
+    )
+    np.testing.assert_array_equal(model.assimilate_batch(X=x.copy()), x)
+    np.testing.assert_array_equal(model.delta_DT, np.zeros_like(x.T))
+
+
+def test_equal_first_and_last_response_can_still_be_informative():
+    x = np.array([[-1.0, 3.0, -1.0, -1.0]])
+    model = ESMDA(covariance=np.ones(1), observations=np.ones(1), alpha=2)
+    model.prepare_assimilation(Y=x + 1, observation_perturbations=np.zeros_like(x))
+    np.testing.assert_allclose(model.assimilate_batch(X=x.copy()), x / 3)
+
+
 if __name__ == "__main__":
     import pytest
 

@@ -315,6 +315,28 @@ class BaseESMDA(ABC):
             D_obs = self.perturb_observations(ensemble_size=N_e, alpha=alpha)
         self.D_obs_minus_D = D_obs - D
 
+        # No cross covariance if every response is constant across members.
+        # Compare before centering: even a constant row can have a rounded mean.
+        if (
+            type(self) is ESMDA
+            and D.size
+            and np.array_equal(D[:, 0], D[:, -1])
+            and np.array_equal(D.min(axis=1), D.max(axis=1))
+        ):
+            if not (
+                np.isfinite(alpha)
+                and alpha > 0
+                and np.isfinite(self.D_obs_minus_D).all()
+                and np.isfinite(self.C_D).all()
+                and np.array_equal(self.C_D, self.C_D.T)
+            ):
+                raise ValueError("Invalid inputs for a zero-spread update")
+            D.fill(0)
+            self.delta_DT = D.T
+            self.term_diag = np.zeros((N_d, 1), dtype=D.dtype)
+            self.termT = self.term_diag.T
+            return
+
         # Compute parts of the Kalman gain
         D -= np.mean(D, axis=1, keepdims=True)  # Center observations
         self.delta_DT, self.term_diag, self.termT = invert_subspace(
