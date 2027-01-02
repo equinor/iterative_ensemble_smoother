@@ -1,0 +1,4868 @@
+{
+  "sweep_p": [
+    {
+      "sweep": "sweep_p",
+      "grid": [
+        16,
+        16,
+        4
+      ],
+      "p": 1024,
+      "m": 1024,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 1024,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 79.0,
+          "stages": {
+            "stage1_grid_s": 0.0019252910278737545,
+            "stage2_cholesky_s": 0.001366332988254726,
+            "stage3_boost_s": 1.1530559989623725,
+            "stage4_cg_s": 0.04994145693490282
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 10696,
+          "stage1_rss_mb": 79.734375,
+          "prec_nnz": 47902,
+          "stage2_rss_mb": 82.984375,
+          "stage3_per_step_s": [
+            0.2280509999836795,
+            0.23593654099386185,
+            0.3437048330088146,
+            0.3453636249760166
+          ],
+          "stage4_per_step_s": [
+            0.010292249964550138,
+            0.011097332986537367,
+            0.013160415983293205,
+            0.015391458000522107
+          ],
+          "forward_s": 0.002822832961101085,
+          "h_nnz_per_step": [
+            6086,
+            10272,
+            12715,
+            13913
+          ],
+          "h_nnz": 42986,
+          "cg_iters_per_step": [
+            35.83,
+            34.44,
+            33.58,
+            31.98
+          ],
+          "cg_iters": 33.957499999999996,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 104.8125,
+          "stage4_rss_mb": 104.875,
+          "peak_self_rss_mb": 104.875,
+          "post_scores": {
+            "rmse": 0.7947915565558541,
+            "crps": 0.44730868190047524,
+            "coverage90": 0.865234375,
+            "rms_std": 0.7550357299064012,
+            "spread_ratio": 0.745008569284139
+          },
+          "total_time_s": 1.2062890799134038,
+          "peak_tree_rss_mb": 104.875
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 1024,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 79.09375,
+          "stages": {
+            "stage1_grid_s": 0.00027379102539271116,
+            "stage2_cholesky_s": 0.0005259999888949096,
+            "stage3_boost_s": 1.1290112920105457,
+            "stage4_cg_s": 0.029858624970074743
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 10696,
+          "stage1_rss_mb": 79.703125,
+          "prec_nnz": 10696,
+          "stage2_rss_mb": 80.9375,
+          "stage3_per_step_s": [
+            0.21804541704477742,
+            0.23942825000267476,
+            0.33302112499950454,
+            0.338516499963589
+          ],
+          "stage4_per_step_s": [
+            0.004810041980817914,
+            0.0064186250092461705,
+            0.008123625011648983,
+            0.010506332968361676
+          ],
+          "forward_s": 0.0029037080239504576,
+          "h_nnz_per_step": [
+            6086,
+            10272,
+            12683,
+            13998
+          ],
+          "h_nnz": 43039,
+          "cg_iters_per_step": [
+            12.0,
+            15.0,
+            16.0,
+            16.76
+          ],
+          "cg_iters": 14.940000000000001,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 101.203125,
+          "stage4_rss_mb": 101.21875,
+          "peak_self_rss_mb": 101.21875,
+          "post_scores": {
+            "rmse": 0.7912789691898707,
+            "crps": 0.44523372212351636,
+            "coverage90": 0.861328125,
+            "rms_std": 0.7542778183561015,
+            "spread_ratio": 0.7442607230864463
+          },
+          "total_time_s": 1.159669707994908,
+          "peak_tree_rss_mb": 101.515625
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 1024,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 80.328125,
+          "stages": {
+            "stage1_grid_s": 0.0003464579931460321,
+            "stage2_cholesky_s": 0.0006212920416146517,
+            "stage3_boost_s": 0.04391608398873359,
+            "stage4_cg_s": 0.025929209019523114
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 10696,
+          "stage1_rss_mb": 80.984375,
+          "prec_nnz": 10696,
+          "stage2_rss_mb": 82.359375,
+          "stage3_per_step_s": [
+            0.011045541963540018,
+            0.011723542003892362,
+            0.010220416996162385,
+            0.010926583025138825
+          ],
+          "stage4_per_step_s": [
+            0.005236457975115627,
+            0.005923292017541826,
+            0.00696745899040252,
+            0.0078020000364631414
+          ],
+          "forward_s": 0.0030218330211937428,
+          "h_nnz_per_step": [
+            6196,
+            5445,
+            2972,
+            1829
+          ],
+          "h_nnz": 16442,
+          "cg_iters_per_step": [
+            13.04,
+            16.0,
+            17.0,
+            17.24
+          ],
+          "cg_iters": 15.82,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 97.328125,
+          "stage4_rss_mb": 97.375,
+          "peak_self_rss_mb": 97.375,
+          "post_scores": {
+            "rmse": 0.8110412396822528,
+            "crps": 0.45693433311135623,
+            "coverage90": 0.880859375,
+            "rms_std": 0.7985338518690578,
+            "spread_ratio": 0.7879290197030392
+          },
+          "total_time_s": 0.07081304304301739,
+          "peak_tree_rss_mb": 97.375
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 1024,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 79.078125,
+          "stages": {
+            "stage1_grid_s": 0.001388082979246974,
+            "stage2_cholesky_s": 0.0357797920005396,
+            "stage3_boost_s": 2.4322389570297673,
+            "stage4_cg_s": 1.4834642909117974
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "stage1_rss_mb": 79.453125,
+          "c_nnz": 10696,
+          "prec_nnz": 47902,
+          "stage2_rss_mb": 82.890625,
+          "stage3_per_step_s": [
+            1.0118371660355479,
+            0.3848817079560831,
+            0.49747425003442913,
+            0.5380458330037072
+          ],
+          "stage4_per_step_s": [
+            0.275736165989656,
+            0.3231165829929523,
+            0.41877491696504876,
+            0.46583662496414036
+          ],
+          "forward_s": 0.003040166979189962,
+          "h_nnz_per_step": [
+            6086,
+            10278,
+            12558,
+            13746
+          ],
+          "h_nnz": 42668,
+          "cg_iters_per_step": [
+            44.35,
+            43.04,
+            41.28,
+            37.46
+          ],
+          "cg_iters": 41.532500000000006,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 110.921875,
+          "stage4_rss_mb": 110.9375,
+          "peak_self_rss_mb": 110.9375,
+          "post_scores": {
+            "rmse": 0.8055001611364554,
+            "crps": 0.452660919195396,
+            "coverage90": 0.857421875,
+            "rms_std": 0.7562950824262779,
+            "spread_ratio": 0.7462511971253062
+          },
+          "total_time_s": 3.9528711229213513,
+          "peak_tree_rss_mb": 883.203125
+        }
+      },
+      "input_arrays_mb": 4.703125,
+      "prior_scores": {
+        "rmse": 0.9026936065256491,
+        "crps": 0.5068381331149528,
+        "coverage90": 0.9189453125,
+        "rms_std": 1.0134591211909107,
+        "spread_ratio": 1.0
+      }
+    },
+    {
+      "sweep": "sweep_p",
+      "grid": [
+        32,
+        32,
+        4
+      ],
+      "p": 4096,
+      "m": 1024,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 4096,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 81.625,
+          "stages": {
+            "stage1_grid_s": 0.0003760840045288205,
+            "stage2_cholesky_s": 0.0034007500507868826,
+            "stage3_boost_s": 2.7811566659947857,
+            "stage4_cg_s": 0.32516112498706207
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 44424,
+          "stage1_rss_mb": 82.5,
+          "prec_nnz": 205182,
+          "stage2_rss_mb": 98.359375,
+          "stage3_per_step_s": [
+            0.6810592080000788,
+            0.5258843749761581,
+            0.7011775000137277,
+            0.8730355830048211
+          ],
+          "stage4_per_step_s": [
+            0.07885825005359948,
+            0.07805537502281368,
+            0.07969208294525743,
+            0.08855541696539149
+          ],
+          "forward_s": 0.0030742919771000743,
+          "h_nnz_per_step": [
+            6012,
+            9838,
+            11230,
+            11836
+          ],
+          "h_nnz": 38916,
+          "cg_iters_per_step": [
+            76.26,
+            73.48,
+            69.86,
+            64.94
+          ],
+          "cg_iters": 71.135,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 155.34375,
+          "stage4_rss_mb": 157.03125,
+          "peak_self_rss_mb": 157.03125,
+          "post_scores": {
+            "rmse": 0.8161591037133493,
+            "crps": 0.45789014414909546,
+            "coverage90": 0.830322265625,
+            "rms_std": 0.7067241186228704,
+            "spread_ratio": 0.7192759571051562
+          },
+          "total_time_s": 3.1100946250371635,
+          "peak_tree_rss_mb": 157.515625
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 4096,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 81.4375,
+          "stages": {
+            "stage1_grid_s": 0.0004502920201048255,
+            "stage2_cholesky_s": 0.002408166998066008,
+            "stage3_boost_s": 2.829881831945386,
+            "stage4_cg_s": 0.08546199899865314
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 44424,
+          "stage1_rss_mb": 82.375,
+          "prec_nnz": 44424,
+          "stage2_rss_mb": 86.8125,
+          "stage3_per_step_s": [
+            0.5590536659583449,
+            0.6984250409877859,
+            0.7313133749994449,
+            0.84108974999981
+          ],
+          "stage4_per_step_s": [
+            0.014274415967520326,
+            0.025244333024602383,
+            0.021259374974761158,
+            0.024683875031769276
+          ],
+          "forward_s": 0.003059667011257261,
+          "h_nnz_per_step": [
+            6012,
+            9839,
+            11198,
+            11868
+          ],
+          "h_nnz": 38917,
+          "cg_iters_per_step": [
+            11.4,
+            14.0,
+            14.56,
+            15.0
+          ],
+          "cg_iters": 13.74,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 135.265625,
+          "stage4_rss_mb": 136.234375,
+          "peak_self_rss_mb": 136.234375,
+          "post_scores": {
+            "rmse": 0.81317848756715,
+            "crps": 0.4561435157262643,
+            "coverage90": 0.83203125,
+            "rms_std": 0.7061176112499561,
+            "spread_ratio": 0.718658677802457
+          },
+          "total_time_s": 2.9182022899622098,
+          "peak_tree_rss_mb": 136.234375
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 4096,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 81.453125,
+          "stages": {
+            "stage1_grid_s": 0.0004474170273169875,
+            "stage2_cholesky_s": 0.0015800410183146596,
+            "stage3_boost_s": 0.06630091491388157,
+            "stage4_cg_s": 0.0750151671236381
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 44424,
+          "stage1_rss_mb": 82.375,
+          "prec_nnz": 44424,
+          "stage2_rss_mb": 87.15625,
+          "stage3_per_step_s": [
+            0.017918540979735553,
+            0.017118040996138006,
+            0.015212124970275909,
+            0.0160522079677321
+          ],
+          "stage4_per_step_s": [
+            0.01537808304419741,
+            0.018365084019023925,
+            0.01954112504608929,
+            0.021730875014327466
+          ],
+          "forward_s": 0.003072333929594606,
+          "h_nnz_per_step": [
+            5503,
+            4200,
+            2393,
+            1494
+          ],
+          "h_nnz": 13590,
+          "cg_iters_per_step": [
+            12.0,
+            14.16,
+            15.0,
+            15.8
+          ],
+          "cg_iters": 14.239999999999998,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 125.765625,
+          "stage4_rss_mb": 126.671875,
+          "peak_self_rss_mb": 126.671875,
+          "post_scores": {
+            "rmse": 0.7778703157794926,
+            "crps": 0.4330069195761932,
+            "coverage90": 0.88330078125,
+            "rms_std": 0.7708006886064541,
+            "spread_ratio": 0.7844905648827523
+          },
+          "total_time_s": 0.1433435400831513,
+          "peak_tree_rss_mb": 127.0
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 4096,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 81.3125,
+          "stages": {
+            "stage1_grid_s": 0.006344333000015467,
+            "stage2_cholesky_s": 0.13148204097524285,
+            "stage3_boost_s": 6.7637182920007035,
+            "stage4_cg_s": 7.609673124912661
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "stage1_rss_mb": 83.15625,
+          "c_nnz": 44424,
+          "prec_nnz": 205182,
+          "stage2_rss_mb": 99.859375,
+          "stage3_per_step_s": [
+            2.028577374992892,
+            1.3478900420013815,
+            1.6049136249930598,
+            1.78233725001337
+          ],
+          "stage4_per_step_s": [
+            1.5754216249915771,
+            1.7655727499513887,
+            2.0929595420020632,
+            2.1757192079676315
+          ],
+          "forward_s": 0.0030985429766587913,
+          "h_nnz_per_step": [
+            6012,
+            9838,
+            11239,
+            11753
+          ],
+          "h_nnz": 38842,
+          "cg_iters_per_step": [
+            99.66,
+            94.52,
+            89.08,
+            77.47
+          ],
+          "cg_iters": 90.1825,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 117.6875,
+          "stage4_rss_mb": 117.6875,
+          "peak_self_rss_mb": 117.6875,
+          "post_scores": {
+            "rmse": 0.7980537024345539,
+            "crps": 0.44704429911715,
+            "coverage90": 0.8369140625,
+            "rms_std": 0.7069320317579101,
+            "spread_ratio": 0.7194875629004867
+          },
+          "total_time_s": 14.511217790888622,
+          "peak_tree_rss_mb": 841.296875
+        }
+      },
+      "input_arrays_mb": 7.046875,
+      "prior_scores": {
+        "rmse": 0.9581138357875156,
+        "crps": 0.5342014523935047,
+        "coverage90": 0.89697265625,
+        "rms_std": 0.9825493423514352,
+        "spread_ratio": 1.0
+      }
+    },
+    {
+      "sweep": "sweep_p",
+      "grid": [
+        32,
+        32,
+        16
+      ],
+      "p": 16384,
+      "m": 1024,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 16384,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 92.171875,
+          "stages": {
+            "stage1_grid_s": 0.0007454580045305192,
+            "stage2_cholesky_s": 0.014765082974918187,
+            "stage3_boost_s": 8.614670251030475,
+            "stage4_cg_s": 2.27188420901075
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 95.03125,
+          "prec_nnz": 1000734,
+          "stage2_rss_mb": 157.640625,
+          "stage3_per_step_s": [
+            1.835352917027194,
+            1.978078500018455,
+            2.3760929999989457,
+            2.42514583398588
+          ],
+          "stage4_per_step_s": [
+            0.5576051670359448,
+            0.5869689999963157,
+            0.5622526250081137,
+            0.5650574169703759
+          ],
+          "forward_s": 0.003182541986461729,
+          "h_nnz_per_step": [
+            6353,
+            9633,
+            11039,
+            11505
+          ],
+          "h_nnz": 38530,
+          "cg_iters_per_step": [
+            122.81,
+            115.31,
+            109.1,
+            102.35
+          ],
+          "cg_iters": 112.39250000000001,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 352.953125,
+          "stage4_rss_mb": 352.96875,
+          "peak_self_rss_mb": 352.96875,
+          "post_scores": {
+            "rmse": 0.841699547206677,
+            "crps": 0.4731934548635979,
+            "coverage90": 0.85565185546875,
+            "rms_std": 0.7844621598031027,
+            "spread_ratio": 0.7854946539145247
+          },
+          "total_time_s": 10.902065001020674,
+          "peak_tree_rss_mb": 353.109375
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 16384,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 90.8125,
+          "stages": {
+            "stage1_grid_s": 0.0008132910006679595,
+            "stage2_cholesky_s": 0.006080374994780868,
+            "stage3_boost_s": 8.73707216506591,
+            "stage4_cg_s": 0.25229899992700666
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 93.59375,
+          "prec_nnz": 198816,
+          "stage2_rss_mb": 109.734375,
+          "stage3_per_step_s": [
+            1.8426650409819558,
+            1.9672633330337703,
+            2.5033192500122823,
+            2.4238245410379022
+          ],
+          "stage4_per_step_s": [
+            0.05527829198399559,
+            0.06243854097556323,
+            0.06232791696675122,
+            0.07225425000069663
+          ],
+          "forward_s": 0.003127374977339059,
+          "h_nnz_per_step": [
+            6353,
+            9633,
+            11037,
+            11480
+          ],
+          "h_nnz": 38503,
+          "cg_iters_per_step": [
+            10.0,
+            11.0,
+            11.44,
+            12.0
+          ],
+          "cg_iters": 11.11,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 257.109375,
+          "stage4_rss_mb": 257.125,
+          "peak_self_rss_mb": 257.125,
+          "post_scores": {
+            "rmse": 0.8438614763545016,
+            "crps": 0.47454016178529823,
+            "coverage90": 0.8553466796875,
+            "rms_std": 0.7845091992242527,
+            "spread_ratio": 0.7855417552480621
+          },
+          "total_time_s": 8.996264830988366,
+          "peak_tree_rss_mb": 269.859375
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 16384,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 90.78125,
+          "stages": {
+            "stage1_grid_s": 0.0007984159747138619,
+            "stage2_cholesky_s": 0.0062604169943369925,
+            "stage3_boost_s": 0.07513008487876505,
+            "stage4_cg_s": 0.2714283329551108
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 93.671875,
+          "prec_nnz": 198816,
+          "stage2_rss_mb": 109.9375,
+          "stage3_per_step_s": [
+            0.01645845896564424,
+            0.02033816697075963,
+            0.018674666993319988,
+            0.019658791949041188
+          ],
+          "stage4_per_step_s": [
+            0.0594371659681201,
+            0.06713329098420218,
+            0.06876929197460413,
+            0.07608858402818441
+          ],
+          "forward_s": 0.003157375962473452,
+          "h_nnz_per_step": [
+            6242,
+            4613,
+            2317,
+            1426
+          ],
+          "h_nnz": 14598,
+          "cg_iters_per_step": [
+            11.36,
+            13.0,
+            13.24,
+            13.44
+          ],
+          "cg_iters": 12.76,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 242.296875,
+          "stage4_rss_mb": 244.84375,
+          "peak_self_rss_mb": 244.84375,
+          "post_scores": {
+            "rmse": 0.8430395113029387,
+            "crps": 0.47323168379523484,
+            "coverage90": 0.879150390625,
+            "rms_std": 0.8298013835758057,
+            "spread_ratio": 0.8308935523075732
+          },
+          "total_time_s": 0.3536172508029267,
+          "peak_tree_rss_mb": 249.71875
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 16384,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 90.796875,
+          "stages": {
+            "stage1_grid_s": 0.024157417006790638,
+            "stage2_cholesky_s": 0.5598537080222741,
+            "stage3_boost_s": 46.07686816592468,
+            "stage4_cg_s": 47.61484400002519
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "stage1_rss_mb": 99.28125,
+          "c_nnz": 198816,
+          "prec_nnz": 1000734,
+          "stage2_rss_mb": 163.6875,
+          "stage3_per_step_s": [
+            10.307243708986789,
+            11.356018249993213,
+            13.487131290952675,
+            10.926474915992003
+          ],
+          "stage4_per_step_s": [
+            11.631245457974728,
+            11.761701583047397,
+            12.200947334000375,
+            12.020949625002686
+          ],
+          "forward_s": 0.003190124058164656,
+          "h_nnz_per_step": [
+            6353,
+            9634,
+            11005,
+            11534
+          ],
+          "h_nnz": 38526,
+          "cg_iters_per_step": [
+            162.9,
+            152.2,
+            139.26,
+            122.52
+          ],
+          "cg_iters": 144.22,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 194.921875,
+          "stage4_rss_mb": 194.921875,
+          "peak_self_rss_mb": 194.921875,
+          "post_scores": {
+            "rmse": 0.8390693174550304,
+            "crps": 0.4713829622782333,
+            "coverage90": 0.85736083984375,
+            "rms_std": 0.7837824591554978,
+            "spread_ratio": 0.7848140586579097
+          },
+          "total_time_s": 94.27572329097893,
+          "peak_tree_rss_mb": 1004.671875
+        }
+      },
+      "input_arrays_mb": 16.421875,
+      "prior_scores": {
+        "rmse": 0.9735247228302598,
+        "crps": 0.5474525899944113,
+        "coverage90": 0.89349365234375,
+        "rms_std": 0.9986855491552025,
+        "spread_ratio": 1.0
+      }
+    },
+    {
+      "sweep": "sweep_p",
+      "grid": [
+        64,
+        64,
+        12
+      ],
+      "p": 49152,
+      "m": 1024,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 49152,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 116.0625,
+          "stages": {
+            "stage1_grid_s": 0.0039174589910544455,
+            "stage2_cholesky_s": 0.0564005000051111,
+            "stage3_boost_s": 23.086117584025487,
+            "stage4_cg_s": 12.74495554191526
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 599832,
+          "stage1_rss_mb": 123.546875,
+          "prec_nnz": 3039230,
+          "stage2_rss_mb": 310.90625,
+          "stage3_per_step_s": [
+            4.932282082969323,
+            5.000180917035323,
+            6.602903624996543,
+            6.550750959024299
+          ],
+          "stage4_per_step_s": [
+            3.388596416916698,
+            3.3833601670339704,
+            3.1166673330008052,
+            2.8563316249637865
+          ],
+          "forward_s": 0.0040782089927233756,
+          "h_nnz_per_step": [
+            5885,
+            9187,
+            10852,
+            11387
+          ],
+          "h_nnz": 37311,
+          "cg_iters_per_step": [
+            216.34,
+            199.88,
+            182.46,
+            166.09
+          ],
+          "cg_iters": 191.19250000000002,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 857.953125,
+          "stage4_rss_mb": 876.1875,
+          "peak_self_rss_mb": 876.1875,
+          "post_scores": {
+            "rmse": 0.9160100227285187,
+            "crps": 0.5147332625134015,
+            "coverage90": 0.8137613932291666,
+            "rms_std": 0.751917835627749,
+            "spread_ratio": 0.7490757143004446
+          },
+          "total_time_s": 35.89139108493691,
+          "peak_tree_rss_mb": 876.375
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 49152,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 115.84375,
+          "stages": {
+            "stage1_grid_s": 0.0016148340073414147,
+            "stage2_cholesky_s": 0.01786274998448789,
+            "stage3_boost_s": 23.4048751660157,
+            "stage4_cg_s": 1.0222482070093974
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 599832,
+          "stage1_rss_mb": 123.40625,
+          "prec_nnz": 599832,
+          "stage2_rss_mb": 170.890625,
+          "stage3_per_step_s": [
+            5.067900917027146,
+            5.239857290987857,
+            6.5470349580282345,
+            6.550081999972463
+          ],
+          "stage4_per_step_s": [
+            0.21239024895476177,
+            0.2554378330241889,
+            0.26674624998122454,
+            0.28767387504922226
+          ],
+          "forward_s": 0.0036365000414662063,
+          "h_nnz_per_step": [
+            5885,
+            9187,
+            10851,
+            11353
+          ],
+          "h_nnz": 37276,
+          "cg_iters_per_step": [
+            9.0,
+            11.12,
+            11.68,
+            12.0
+          ],
+          "cg_iters": 10.95,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 540.140625,
+          "stage4_rss_mb": 540.140625,
+          "peak_self_rss_mb": 540.140625,
+          "post_scores": {
+            "rmse": 0.9183666429099154,
+            "crps": 0.5161566184640254,
+            "coverage90": 0.812744140625,
+            "rms_std": 0.7523368279410194,
+            "spread_ratio": 0.7494931228941474
+          },
+          "total_time_s": 24.446600957016926,
+          "peak_tree_rss_mb": 540.140625
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 49152,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 115.859375,
+          "stages": {
+            "stage1_grid_s": 0.0015895420219749212,
+            "stage2_cholesky_s": 0.01590058399597183,
+            "stage3_boost_s": 0.122687291004695,
+            "stage4_cg_s": 1.1326245819218457
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 599832,
+          "stage1_rss_mb": 123.484375,
+          "prec_nnz": 599832,
+          "stage2_rss_mb": 171.359375,
+          "stage3_per_step_s": [
+            0.0252682909485884,
+            0.032673167006578296,
+            0.03175462502986193,
+            0.032991208019666374
+          ],
+          "stage4_per_step_s": [
+            0.22680262400535867,
+            0.28519495797809213,
+            0.3088431659853086,
+            0.3117838339530863
+          ],
+          "forward_s": 0.0036467500030994415,
+          "h_nnz_per_step": [
+            5341,
+            4557,
+            2041,
+            1281
+          ],
+          "h_nnz": 13220,
+          "cg_iters_per_step": [
+            10.0,
+            13.32,
+            14.0,
+            14.0
+          ],
+          "cg_iters": 12.83,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 521.265625,
+          "stage4_rss_mb": 524.34375,
+          "peak_self_rss_mb": 524.34375,
+          "post_scores": {
+            "rmse": 0.9002862327640773,
+            "crps": 0.505882397203003,
+            "coverage90": 0.8541056315104166,
+            "rms_std": 0.8249436885056487,
+            "spread_ratio": 0.8218255418946301
+          },
+          "total_time_s": 1.2728019989444874,
+          "peak_tree_rss_mb": 533.890625
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 49152,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 115.75,
+          "stages": {
+            "stage1_grid_s": 0.0765735000022687,
+            "stage2_cholesky_s": 1.6581379580311477,
+            "stage3_boost_s": 279.0674024159671,
+            "stage4_cg_s": 219.71412483399035
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "stage1_rss_mb": 141.71875,
+          "c_nnz": 599832,
+          "prec_nnz": 3039230,
+          "stage2_rss_mb": 334.609375,
+          "stage3_per_step_s": [
+            61.84984683297807,
+            58.551888999994844,
+            80.49666941701435,
+            78.16899716597982
+          ],
+          "stage4_per_step_s": [
+            62.18957066698931,
+            57.070273332996294,
+            53.345365458983,
+            47.10891537502175
+          ],
+          "forward_s": 0.004989792010746896,
+          "h_nnz_per_step": [
+            5885,
+            9187,
+            10852,
+            11328
+          ],
+          "h_nnz": 37252,
+          "cg_iters_per_step": [
+            295.38,
+            254.29,
+            224.16,
+            189.6
+          ],
+          "cg_iters": 240.8575,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 373.140625,
+          "stage4_rss_mb": 373.140625,
+          "peak_self_rss_mb": 373.140625,
+          "post_scores": {
+            "rmse": 0.9165964472383581,
+            "crps": 0.5156087777171273,
+            "coverage90": 0.8126220703125,
+            "rms_std": 0.7519888273858331,
+            "spread_ratio": 0.7491464377217767
+          },
+          "total_time_s": 500.51623870799085,
+          "peak_tree_rss_mb": 1402.359375
+        }
+      },
+      "input_arrays_mb": 41.421875,
+      "prior_scores": {
+        "rmse": 1.0504939132452895,
+        "crps": 0.5933107959799945,
+        "coverage90": 0.8689168294270834,
+        "rms_std": 1.003794170967028,
+        "spread_ratio": 1.0
+      }
+    },
+    {
+      "sweep": "sweep_p",
+      "grid": [
+        100,
+        100,
+        10
+      ],
+      "p": 100000,
+      "m": 1024,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 100000,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 154.65625,
+          "stages": {
+            "stage1_grid_s": 0.003134500002488494,
+            "stage2_cholesky_s": 0.11666895798407495,
+            "stage3_boost_s": 45.9019249570556,
+            "stage4_cg_s": 39.442860917013604
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 1216420,
+          "stage1_rss_mb": 169.21875,
+          "prec_nnz": 6153526,
+          "stage2_rss_mb": 547.578125,
+          "stage3_per_step_s": [
+            10.474049207987264,
+            10.263084833044559,
+            12.642248957999982,
+            12.522541958023794
+          ],
+          "stage4_per_step_s": [
+            10.704434459039476,
+            9.986888457962777,
+            9.610645417007618,
+            9.140892583003733
+          ],
+          "forward_s": 0.004422249970957637,
+          "h_nnz_per_step": [
+            5715,
+            9018,
+            10476,
+            11021
+          ],
+          "h_nnz": 36230,
+          "cg_iters_per_step": [
+            290.33,
+            268.49,
+            249.19,
+            231.44
+          ],
+          "cg_iters": 259.8625,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 1590.28125,
+          "stage4_rss_mb": 1590.28125,
+          "peak_self_rss_mb": 1590.28125,
+          "post_scores": {
+            "rmse": 0.9139582705772902,
+            "crps": 0.5105116767398954,
+            "coverage90": 0.83384,
+            "rms_std": 0.7793607605560463,
+            "spread_ratio": 0.7735209475653735
+          },
+          "total_time_s": 85.46458933205577,
+          "peak_tree_rss_mb": 1590.28125
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 100000,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 154.8125,
+          "stages": {
+            "stage1_grid_s": 0.0031970840063877404,
+            "stage2_cholesky_s": 0.030781209003180265,
+            "stage3_boost_s": 44.72079599904828,
+            "stage4_cg_s": 1.7375474579748698
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 1216420,
+          "stage1_rss_mb": 169.4375,
+          "prec_nnz": 1216420,
+          "stage2_rss_mb": 267.640625,
+          "stage3_per_step_s": [
+            10.05814995802939,
+            9.704609040985815,
+            11.88998174999142,
+            13.068055250041652
+          ],
+          "stage4_per_step_s": [
+            0.35205675003817305,
+            0.4254579159896821,
+            0.47380570898531005,
+            0.4862270829617046
+          ],
+          "forward_s": 0.00443825003458187,
+          "h_nnz_per_step": [
+            5715,
+            9019,
+            10473,
+            11062
+          ],
+          "h_nnz": 36269,
+          "cg_iters_per_step": [
+            8.12,
+            10.32,
+            11.0,
+            11.0
+          ],
+          "cg_iters": 10.11,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 877.171875,
+          "stage4_rss_mb": 877.203125,
+          "peak_self_rss_mb": 877.203125,
+          "post_scores": {
+            "rmse": 0.9110814683192183,
+            "crps": 0.5089727728563227,
+            "coverage90": 0.83487,
+            "rms_std": 0.7794073415279447,
+            "spread_ratio": 0.7735671795022953
+          },
+          "total_time_s": 46.492321750032715,
+          "peak_tree_rss_mb": 877.5625
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 100000,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 154.65625,
+          "stages": {
+            "stage1_grid_s": 0.002998207986820489,
+            "stage2_cholesky_s": 0.03352670802269131,
+            "stage3_boost_s": 0.17397191608324647,
+            "stage4_cg_s": 1.9578924170346
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 1216420,
+          "stage1_rss_mb": 169.34375,
+          "prec_nnz": 1216420,
+          "stage2_rss_mb": 267.21875,
+          "stage3_per_step_s": [
+            0.04213612503372133,
+            0.04496179101988673,
+            0.04487937502563,
+            0.04199462500400841
+          ],
+          "stage4_per_step_s": [
+            0.40489070903277025,
+            0.46880620799493045,
+            0.5161164170131087,
+            0.5680790829937905
+          ],
+          "forward_s": 0.005151832010596991,
+          "h_nnz_per_step": [
+            4964,
+            4670,
+            2560,
+            1488
+          ],
+          "h_nnz": 13682,
+          "cg_iters_per_step": [
+            9.4,
+            12.48,
+            13.0,
+            13.68
+          ],
+          "cg_iters": 12.14,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 884.75,
+          "stage4_rss_mb": 884.75,
+          "peak_self_rss_mb": 884.75,
+          "post_scores": {
+            "rmse": 0.9474963952513478,
+            "crps": 0.5268801021122128,
+            "coverage90": 0.85304,
+            "rms_std": 0.8425568452496045,
+            "spread_ratio": 0.8362434989030956
+          },
+          "total_time_s": 2.168389249127358,
+          "peak_tree_rss_mb": 884.75
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 100000,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 154.6875,
+          "stages": {
+            "stage1_grid_s": 0.16953295801067725,
+            "stage2_cholesky_s": 3.328349250019528,
+            "stage3_boost_s": 638.2381493113935,
+            "stage4_cg_s": 563.3206496509374
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": true,
+            "stage4": true
+          },
+          "stage1_rss_mb": 207.375,
+          "c_nnz": 1216420,
+          "prec_nnz": 6153526,
+          "stage2_rss_mb": 598.984375,
+          "stage3_per_step_s": [
+            143.4053239999339,
+            145.90165399946272,
+            178.6311166556552,
+            170.30005465634167
+          ],
+          "stage4_per_step_s": [
+            159.2447417502408,
+            145.37973916041665,
+            135.90024916047696,
+            122.79591957980301
+          ],
+          "forward_s": 0.00392341596307233,
+          "h_nnz_per_step": [
+            5715,
+            9018,
+            10476,
+            11021
+          ],
+          "h_nnz": 36230,
+          "cg_iters_per_step": [
+            385.2,
+            333.4,
+            306.3,
+            266.6
+          ],
+          "cg_iters": 322.875,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 629.984375,
+          "stage4_rss_mb": 630.0,
+          "peak_self_rss_mb": 630.0,
+          "total_time_s": 1205.0566811703611,
+          "peak_tree_rss_mb": 1947.828125
+        }
+      },
+      "input_arrays_mb": 80.2158203125,
+      "prior_scores": {
+        "rmse": 1.0328050597103495,
+        "crps": 0.5761010038294411,
+        "coverage90": 0.8751,
+        "rms_std": 1.0075496507354498,
+        "spread_ratio": 1.0
+      }
+    },
+    {
+      "sweep": "sweep_p",
+      "grid": [
+        100,
+        100,
+        20
+      ],
+      "p": 200000,
+      "m": 1024,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 200000,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 230.796875,
+          "stages": {
+            "stage1_grid_s": 0.005710999947041273,
+            "stage2_cholesky_s": 0.22662808297900483,
+            "stage3_boost_s": 84.0302186650224,
+            "stage4_cg_s": 112.77759979094844
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 2502440,
+          "stage1_rss_mb": 259.421875,
+          "prec_nnz": 12916086,
+          "stage2_rss_mb": 1047.0625,
+          "stage3_per_step_s": [
+            20.334714249998797,
+            19.165559291024692,
+            22.438124415988568,
+            22.091820708010346
+          ],
+          "stage4_per_step_s": [
+            30.996065540937707,
+            28.8374194590142,
+            27.38140333298361,
+            25.562711458012927
+          ],
+          "forward_s": 0.0044230829807929695,
+          "h_nnz_per_step": [
+            5792,
+            8905,
+            10378,
+            10890
+          ],
+          "h_nnz": 35965,
+          "cg_iters_per_step": [
+            373.62,
+            343.09,
+            319.15,
+            292.93
+          ],
+          "cg_iters": 332.19750000000005,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 2857.640625,
+          "stage4_rss_mb": 2857.640625,
+          "peak_self_rss_mb": 2857.640625,
+          "post_scores": {
+            "rmse": 0.8686862497920664,
+            "crps": 0.48723086240687,
+            "coverage90": 0.860155,
+            "rms_std": 0.8113021905460521,
+            "spread_ratio": 0.8035798378820543
+          },
+          "total_time_s": 197.0401575388969,
+          "peak_tree_rss_mb": 2857.640625
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 200000,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 230.890625,
+          "stages": {
+            "stage1_grid_s": 0.0053172080079093575,
+            "stage2_cholesky_s": 0.06818358297459781,
+            "stage3_boost_s": 83.93874249997316,
+            "stage4_cg_s": 3.7875372910057195
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 2502440,
+          "stage1_rss_mb": 259.609375,
+          "prec_nnz": 2502440,
+          "stage2_rss_mb": 452.875,
+          "stage3_per_step_s": [
+            19.555286874994636,
+            18.74708900001133,
+            22.66519024997251,
+            22.971176374994684
+          ],
+          "stage4_per_step_s": [
+            0.8106668750406243,
+            0.9583516659913585,
+            1.0228909580036998,
+            0.9956277919700369
+          ],
+          "forward_s": 0.003543166967574507,
+          "h_nnz_per_step": [
+            5792,
+            8905,
+            10378,
+            10895
+          ],
+          "h_nnz": 35970,
+          "cg_iters_per_step": [
+            8.0,
+            10.0,
+            10.0,
+            10.04
+          ],
+          "cg_iters": 9.51,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 1620.421875,
+          "stage4_rss_mb": 1624.59375,
+          "peak_self_rss_mb": 1624.59375,
+          "post_scores": {
+            "rmse": 0.8686972114310696,
+            "crps": 0.487258704646512,
+            "coverage90": 0.86012,
+            "rms_std": 0.8112202119456665,
+            "spread_ratio": 0.8034986395922245
+          },
+          "total_time_s": 87.79978058196139,
+          "peak_tree_rss_mb": 1624.59375
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 200000,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 231.125,
+          "stages": {
+            "stage1_grid_s": 0.005570582987274975,
+            "stage2_cholesky_s": 0.06708379200426862,
+            "stage3_boost_s": 0.25788441696204245,
+            "stage4_cg_s": 4.172216166974977
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 2502440,
+          "stage1_rss_mb": 259.90625,
+          "prec_nnz": 2502440,
+          "stage2_rss_mb": 452.6875,
+          "stage3_per_step_s": [
+            0.06314595800358802,
+            0.06265783298294991,
+            0.06712341698585078,
+            0.06495720898965374
+          ],
+          "stage4_per_step_s": [
+            0.877486040990334,
+            1.0510021669906564,
+            1.124530125001911,
+            1.1191978339920752
+          ],
+          "forward_s": 0.0037680419627577066,
+          "h_nnz_per_step": [
+            5097,
+            4721,
+            2563,
+            1690
+          ],
+          "h_nnz": 14071,
+          "cg_iters_per_step": [
+            9.0,
+            11.84,
+            12.0,
+            12.04
+          ],
+          "cg_iters": 11.22,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 1628.484375,
+          "stage4_rss_mb": 1628.484375,
+          "peak_self_rss_mb": 1628.484375,
+          "post_scores": {
+            "rmse": 0.8590254007368162,
+            "crps": 0.4811980577704527,
+            "coverage90": 0.88598,
+            "rms_std": 0.8605657243517807,
+            "spread_ratio": 0.8523744583951088
+          },
+          "total_time_s": 4.502754958928563,
+          "peak_tree_rss_mb": 1629.015625
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 200000,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 232.140625,
+          "stages": {
+            "stage1_grid_s": 0.3365274160169065,
+            "stage2_cholesky_s": 6.688151624985039,
+            "stage3_boost_s": 1713.331982656382,
+            "stage4_cg_s": 1489.9121224065893
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": true,
+            "stage4": true
+          },
+          "stage1_rss_mb": 340.171875,
+          "c_nnz": 2502440,
+          "prec_nnz": 12916086,
+          "stage2_rss_mb": 1138.296875,
+          "stage3_per_step_s": [
+            427.18621332757175,
+            383.53410732839257,
+            446.76542000006884,
+            455.84624200034887
+          ],
+          "stage4_per_step_s": [
+            431.96594158600783,
+            387.94434332987294,
+            359.9036104104016,
+            310.09822708030697
+          ],
+          "forward_s": 0.00409687397768721,
+          "h_nnz_per_step": [
+            5792,
+            8905,
+            10378,
+            10890
+          ],
+          "h_nnz": 35965,
+          "cg_iters_per_step": [
+            489.9,
+            428.3,
+            387.9,
+            325.3
+          ],
+          "cg_iters": 407.84999999999997,
+          "cg_conv_per_step": [
+            false,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": false,
+          "stage3_rss_mb": 1185.296875,
+          "stage4_rss_mb": 1186.859375,
+          "peak_self_rss_mb": 1186.859375,
+          "total_time_s": 3210.2687841039733,
+          "peak_tree_rss_mb": 3149.75
+        }
+      },
+      "input_arrays_mb": 156.509765625,
+      "prior_scores": {
+        "rmse": 1.0141803386072994,
+        "crps": 0.5693002891766012,
+        "coverage90": 0.88191,
+        "rms_std": 1.0096099383035182,
+        "spread_ratio": 1.0
+      }
+    },
+    {
+      "sweep": "sweep_p",
+      "grid": [
+        128,
+        128,
+        32
+      ],
+      "p": 524288,
+      "m": 1024,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 524288,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 478.4375,
+          "stages": {
+            "stage1_grid_s": 0.023338666011113673,
+            "stage2_cholesky_s": 1.2531306659802794,
+            "stage3_boost_s": 203.68554387497716,
+            "stage4_cg_s": 486.2705117909936
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 6644288,
+          "stage1_rss_mb": 552.796875,
+          "prec_nnz": 34610654,
+          "stage2_rss_mb": 1725.015625,
+          "stage3_per_step_s": [
+            47.84169616701547,
+            45.7024507499882,
+            54.407141874951776,
+            55.73425508302171
+          ],
+          "stage4_per_step_s": [
+            123.7007239999948,
+            124.24000070797047,
+            119.07621341699269,
+            119.25357366603566
+          ],
+          "forward_s": 0.014500833000056446,
+          "h_nnz_per_step": [
+            5840,
+            8620,
+            10022,
+            10590
+          ],
+          "h_nnz": 35072,
+          "cg_iters_per_step": [
+            500.0,
+            495.28,
+            460.45,
+            432.84
+          ],
+          "cg_iters": 472.1425,
+          "cg_conv_per_step": [
+            false,
+            false,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            51,
+            3,
+            0,
+            0
+          ],
+          "cg_all_conv": false,
+          "stage3_rss_mb": 5822.921875,
+          "stage4_rss_mb": 5822.921875,
+          "peak_self_rss_mb": 5822.921875,
+          "post_scores": {
+            "rmse": 0.9413533751173786,
+            "crps": 0.5322641126537369,
+            "coverage90": 0.8346023559570312,
+            "rms_std": 0.840721034345774,
+            "spread_ratio": 0.8403675130555116
+          },
+          "total_time_s": 691.2325249979622,
+          "peak_tree_rss_mb": 5822.921875
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 524288,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 478.453125,
+          "stages": {
+            "stage1_grid_s": 0.014370166987646371,
+            "stage2_cholesky_s": 0.1760237499838695,
+            "stage3_boost_s": 203.38397779205116,
+            "stage4_cg_s": 12.177920165995602
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 6644288,
+          "stage1_rss_mb": 552.671875,
+          "prec_nnz": 6644288,
+          "stage2_rss_mb": 1058.6875,
+          "stage3_per_step_s": [
+            45.582509458996356,
+            46.73885154101299,
+            54.445909542031586,
+            56.61670725001022
+          ],
+          "stage4_per_step_s": [
+            2.5129983330261894,
+            3.141402041015681,
+            3.1244653329486027,
+            3.3990544590051286
+          ],
+          "forward_s": 0.008615082944743335,
+          "h_nnz_per_step": [
+            5840,
+            8621,
+            10018,
+            10583
+          ],
+          "h_nnz": 35062,
+          "cg_iters_per_step": [
+            7.12,
+            9.0,
+            9.0,
+            9.64
+          ],
+          "cg_iters": 8.690000000000001,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 3965.9375,
+          "stage4_rss_mb": 3965.9375,
+          "peak_self_rss_mb": 3965.9375,
+          "post_scores": {
+            "rmse": 0.942211240918587,
+            "crps": 0.5327308212979519,
+            "coverage90": 0.8342247009277344,
+            "rms_std": 0.8408201750465096,
+            "spread_ratio": 0.8404666120678072
+          },
+          "total_time_s": 215.75229187501827,
+          "peak_tree_rss_mb": 3965.9375
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 524288,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 478.84375,
+          "stages": {
+            "stage1_grid_s": 0.014119250001385808,
+            "stage2_cholesky_s": 0.17447987495688722,
+            "stage3_boost_s": 0.6440068350057118,
+            "stage4_cg_s": 13.496183875075076
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 6644288,
+          "stage1_rss_mb": 553.296875,
+          "prec_nnz": 6644288,
+          "stage2_rss_mb": 1059.453125,
+          "stage3_per_step_s": [
+            0.15453879197593778,
+            0.16134208400035277,
+            0.15148529200814664,
+            0.17664066702127457
+          ],
+          "stage4_per_step_s": [
+            2.7556844170903787,
+            3.486007208004594,
+            3.5199008749914356,
+            3.7345913749886677
+          ],
+          "forward_s": 0.006527624966111034,
+          "h_nnz_per_step": [
+            4962,
+            4557,
+            2800,
+            1840
+          ],
+          "h_nnz": 14159,
+          "cg_iters_per_step": [
+            8.08,
+            10.92,
+            11.0,
+            11.56
+          ],
+          "cg_iters": 10.39,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 4114.90625,
+          "stage4_rss_mb": 4114.953125,
+          "peak_self_rss_mb": 4114.953125,
+          "post_scores": {
+            "rmse": 0.9347749742401632,
+            "crps": 0.5266132878989245,
+            "coverage90": 0.8588733673095703,
+            "rms_std": 0.8815845722849757,
+            "spread_ratio": 0.8812138679695874
+          },
+          "total_time_s": 14.32878983503906,
+          "peak_tree_rss_mb": 4114.953125
+        }
+      },
+      "input_arrays_mb": 403.921875,
+      "prior_scores": {
+        "rmse": 0.9776529703203947,
+        "crps": 0.5486074776568842,
+        "coverage90": 0.8923568725585938,
+        "rms_std": 1.0004206746271962,
+        "spread_ratio": 1.0
+      }
+    }
+  ],
+  "sweep_m_16k": [
+    {
+      "sweep": "sweep_m_16k",
+      "grid": [
+        32,
+        32,
+        16
+      ],
+      "p": 16384,
+      "m": 256,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 16384,
+          "m": 256,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 87.3125,
+          "stages": {
+            "stage1_grid_s": 0.0007575420313514769,
+            "stage2_cholesky_s": 0.014189916022587568,
+            "stage3_boost_s": 1.962427916994784,
+            "stage4_cg_s": 2.437417414970696
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 90.296875,
+          "prec_nnz": 1000734,
+          "stage2_rss_mb": 153.171875,
+          "stage3_per_step_s": [
+            0.4444080420071259,
+            0.46105900005204603,
+            0.490930916974321,
+            0.5660299579612911
+          ],
+          "stage4_per_step_s": [
+            0.6413522909861058,
+            0.5888509579817764,
+            0.6329192499979399,
+            0.5742949160048738
+          ],
+          "forward_s": 0.0009529999806545675,
+          "h_nnz_per_step": [
+            1595,
+            2219,
+            2542,
+            2759
+          ],
+          "h_nnz": 9115,
+          "cg_iters_per_step": [
+            134.79,
+            129.69,
+            123.87,
+            117.56
+          ],
+          "cg_iters": 126.4775,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 330.421875,
+          "stage4_rss_mb": 330.5,
+          "peak_self_rss_mb": 330.5,
+          "post_scores": {
+            "rmse": 0.8328434255173982,
+            "crps": 0.46714550266559335,
+            "coverage90": 0.8890380859375,
+            "rms_std": 0.8412845152341343,
+            "spread_ratio": 0.8423917978444614
+          },
+          "total_time_s": 4.414792790019419,
+          "peak_tree_rss_mb": 336.984375
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 16384,
+          "m": 256,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 87.25,
+          "stages": {
+            "stage1_grid_s": 0.0007621669792570174,
+            "stage2_cholesky_s": 0.005987000011373311,
+            "stage3_boost_s": 2.0356041659833863,
+            "stage4_cg_s": 0.18745258398121223
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 90.21875,
+          "prec_nnz": 198816,
+          "stage2_rss_mb": 107.078125,
+          "stage3_per_step_s": [
+            0.44774666702141985,
+            0.44246108300285414,
+            0.4969165829825215,
+            0.6484798329765908
+          ],
+          "stage4_per_step_s": [
+            0.04213841597083956,
+            0.045851292030420154,
+            0.04682170896558091,
+            0.052641167014371604
+          ],
+          "forward_s": 0.0009614580776542425,
+          "h_nnz_per_step": [
+            1595,
+            2219,
+            2543,
+            2743
+          ],
+          "h_nnz": 9100,
+          "cg_iters_per_step": [
+            7.0,
+            8.36,
+            9.0,
+            9.6
+          ],
+          "cg_iters": 8.49,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 234.453125,
+          "stage4_rss_mb": 234.5,
+          "peak_self_rss_mb": 234.5,
+          "post_scores": {
+            "rmse": 0.8380672492313771,
+            "crps": 0.47028027022769375,
+            "coverage90": 0.886474609375,
+            "rms_std": 0.8410743935671648,
+            "spread_ratio": 0.8421813996193672
+          },
+          "total_time_s": 2.229805916955229,
+          "peak_tree_rss_mb": 247.21875
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 16384,
+          "m": 256,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 87.28125,
+          "stages": {
+            "stage1_grid_s": 0.0008527919999323785,
+            "stage2_cholesky_s": 0.006650333001744002,
+            "stage3_boost_s": 0.03883183200377971,
+            "stage4_cg_s": 0.20767958398209885
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 90.3125,
+          "prec_nnz": 198816,
+          "stage2_rss_mb": 106.390625,
+          "stage3_per_step_s": [
+            0.01025312498677522,
+            0.010059749998617917,
+            0.009652665990870446,
+            0.008866291027516127
+          ],
+          "stage4_per_step_s": [
+            0.04378304199781269,
+            0.0495660409796983,
+            0.058330167026724666,
+            0.05600033397786319
+          ],
+          "forward_s": 0.0009669989231042564,
+          "h_nnz_per_step": [
+            1542,
+            1471,
+            1133,
+            825
+          ],
+          "h_nnz": 4971,
+          "cg_iters_per_step": [
+            8.0,
+            10.0,
+            10.84,
+            11.16
+          ],
+          "cg_iters": 10.0,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 231.359375,
+          "stage4_rss_mb": 234.390625,
+          "peak_self_rss_mb": 234.390625,
+          "post_scores": {
+            "rmse": 0.8423705741733046,
+            "crps": 0.47247655518801246,
+            "coverage90": 0.891357421875,
+            "rms_std": 0.8568063989259801,
+            "spread_ratio": 0.8579341111431529
+          },
+          "total_time_s": 0.25401454098755494,
+          "peak_tree_rss_mb": 239.265625
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 16384,
+          "m": 256,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 87.0625,
+          "stages": {
+            "stage1_grid_s": 0.0255338330171071,
+            "stage2_cholesky_s": 0.5521795829990879,
+            "stage3_boost_s": 11.314238958992064,
+            "stage4_cg_s": 49.13141887594247
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "stage1_rss_mb": 95.578125,
+          "c_nnz": 198816,
+          "prec_nnz": 1000734,
+          "stage2_rss_mb": 160.265625,
+          "stage3_per_step_s": [
+            3.2693401249707676,
+            2.530111374973785,
+            2.5123102090437897,
+            3.0024772500037216
+          ],
+          "stage4_per_step_s": [
+            13.356349667010363,
+            12.107768166984897,
+            11.948535458999686,
+            11.718765582947526
+          ],
+          "forward_s": 0.0008800410432741046,
+          "h_nnz_per_step": [
+            1595,
+            2218,
+            2539,
+            2745
+          ],
+          "h_nnz": 9097,
+          "cg_iters_per_step": [
+            191.8,
+            168.81,
+            159.28,
+            149.15
+          ],
+          "cg_iters": 167.26,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 184.125,
+          "stage4_rss_mb": 184.25,
+          "peak_self_rss_mb": 184.25,
+          "post_scores": {
+            "rmse": 0.8360253325878589,
+            "crps": 0.4688992998146424,
+            "coverage90": 0.88800048828125,
+            "rms_std": 0.8403811612414082,
+            "spread_ratio": 0.8414872548744643
+          },
+          "total_time_s": 61.02337125095073,
+          "peak_tree_rss_mb": 930.171875
+        }
+      },
+      "input_arrays_mb": 13.48046875,
+      "prior_scores": {
+        "rmse": 0.9735247228302598,
+        "crps": 0.5474525899944113,
+        "coverage90": 0.89349365234375,
+        "rms_std": 0.9986855491552025,
+        "spread_ratio": 1.0
+      }
+    },
+    {
+      "sweep": "sweep_m_16k",
+      "grid": [
+        32,
+        32,
+        16
+      ],
+      "p": 16384,
+      "m": 1024,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 16384,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 92.171875,
+          "stages": {
+            "stage1_grid_s": 0.0007454580045305192,
+            "stage2_cholesky_s": 0.014765082974918187,
+            "stage3_boost_s": 8.614670251030475,
+            "stage4_cg_s": 2.27188420901075
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 95.03125,
+          "prec_nnz": 1000734,
+          "stage2_rss_mb": 157.640625,
+          "stage3_per_step_s": [
+            1.835352917027194,
+            1.978078500018455,
+            2.3760929999989457,
+            2.42514583398588
+          ],
+          "stage4_per_step_s": [
+            0.5576051670359448,
+            0.5869689999963157,
+            0.5622526250081137,
+            0.5650574169703759
+          ],
+          "forward_s": 0.003182541986461729,
+          "h_nnz_per_step": [
+            6353,
+            9633,
+            11039,
+            11505
+          ],
+          "h_nnz": 38530,
+          "cg_iters_per_step": [
+            122.81,
+            115.31,
+            109.1,
+            102.35
+          ],
+          "cg_iters": 112.39250000000001,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 352.953125,
+          "stage4_rss_mb": 352.96875,
+          "peak_self_rss_mb": 352.96875,
+          "post_scores": {
+            "rmse": 0.841699547206677,
+            "crps": 0.4731934548635979,
+            "coverage90": 0.85565185546875,
+            "rms_std": 0.7844621598031027,
+            "spread_ratio": 0.7854946539145247
+          },
+          "total_time_s": 10.902065001020674,
+          "peak_tree_rss_mb": 353.109375
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 16384,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 90.8125,
+          "stages": {
+            "stage1_grid_s": 0.0008132910006679595,
+            "stage2_cholesky_s": 0.006080374994780868,
+            "stage3_boost_s": 8.73707216506591,
+            "stage4_cg_s": 0.25229899992700666
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 93.59375,
+          "prec_nnz": 198816,
+          "stage2_rss_mb": 109.734375,
+          "stage3_per_step_s": [
+            1.8426650409819558,
+            1.9672633330337703,
+            2.5033192500122823,
+            2.4238245410379022
+          ],
+          "stage4_per_step_s": [
+            0.05527829198399559,
+            0.06243854097556323,
+            0.06232791696675122,
+            0.07225425000069663
+          ],
+          "forward_s": 0.003127374977339059,
+          "h_nnz_per_step": [
+            6353,
+            9633,
+            11037,
+            11480
+          ],
+          "h_nnz": 38503,
+          "cg_iters_per_step": [
+            10.0,
+            11.0,
+            11.44,
+            12.0
+          ],
+          "cg_iters": 11.11,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 257.109375,
+          "stage4_rss_mb": 257.125,
+          "peak_self_rss_mb": 257.125,
+          "post_scores": {
+            "rmse": 0.8438614763545016,
+            "crps": 0.47454016178529823,
+            "coverage90": 0.8553466796875,
+            "rms_std": 0.7845091992242527,
+            "spread_ratio": 0.7855417552480621
+          },
+          "total_time_s": 8.996264830988366,
+          "peak_tree_rss_mb": 269.859375
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 16384,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 90.78125,
+          "stages": {
+            "stage1_grid_s": 0.0007984159747138619,
+            "stage2_cholesky_s": 0.0062604169943369925,
+            "stage3_boost_s": 0.07513008487876505,
+            "stage4_cg_s": 0.2714283329551108
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 93.671875,
+          "prec_nnz": 198816,
+          "stage2_rss_mb": 109.9375,
+          "stage3_per_step_s": [
+            0.01645845896564424,
+            0.02033816697075963,
+            0.018674666993319988,
+            0.019658791949041188
+          ],
+          "stage4_per_step_s": [
+            0.0594371659681201,
+            0.06713329098420218,
+            0.06876929197460413,
+            0.07608858402818441
+          ],
+          "forward_s": 0.003157375962473452,
+          "h_nnz_per_step": [
+            6242,
+            4613,
+            2317,
+            1426
+          ],
+          "h_nnz": 14598,
+          "cg_iters_per_step": [
+            11.36,
+            13.0,
+            13.24,
+            13.44
+          ],
+          "cg_iters": 12.76,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 242.296875,
+          "stage4_rss_mb": 244.84375,
+          "peak_self_rss_mb": 244.84375,
+          "post_scores": {
+            "rmse": 0.8430395113029387,
+            "crps": 0.47323168379523484,
+            "coverage90": 0.879150390625,
+            "rms_std": 0.8298013835758057,
+            "spread_ratio": 0.8308935523075732
+          },
+          "total_time_s": 0.3536172508029267,
+          "peak_tree_rss_mb": 249.71875
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 16384,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 90.796875,
+          "stages": {
+            "stage1_grid_s": 0.024157417006790638,
+            "stage2_cholesky_s": 0.5598537080222741,
+            "stage3_boost_s": 46.07686816592468,
+            "stage4_cg_s": 47.61484400002519
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "stage1_rss_mb": 99.28125,
+          "c_nnz": 198816,
+          "prec_nnz": 1000734,
+          "stage2_rss_mb": 163.6875,
+          "stage3_per_step_s": [
+            10.307243708986789,
+            11.356018249993213,
+            13.487131290952675,
+            10.926474915992003
+          ],
+          "stage4_per_step_s": [
+            11.631245457974728,
+            11.761701583047397,
+            12.200947334000375,
+            12.020949625002686
+          ],
+          "forward_s": 0.003190124058164656,
+          "h_nnz_per_step": [
+            6353,
+            9634,
+            11005,
+            11534
+          ],
+          "h_nnz": 38526,
+          "cg_iters_per_step": [
+            162.9,
+            152.2,
+            139.26,
+            122.52
+          ],
+          "cg_iters": 144.22,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 194.921875,
+          "stage4_rss_mb": 194.921875,
+          "peak_self_rss_mb": 194.921875,
+          "post_scores": {
+            "rmse": 0.8390693174550304,
+            "crps": 0.4713829622782333,
+            "coverage90": 0.85736083984375,
+            "rms_std": 0.7837824591554978,
+            "spread_ratio": 0.7848140586579097
+          },
+          "total_time_s": 94.27572329097893,
+          "peak_tree_rss_mb": 1004.671875
+        }
+      },
+      "input_arrays_mb": 16.421875,
+      "prior_scores": {
+        "rmse": 0.9735247228302598,
+        "crps": 0.5474525899944113,
+        "coverage90": 0.89349365234375,
+        "rms_std": 0.9986855491552025,
+        "spread_ratio": 1.0
+      }
+    },
+    {
+      "sweep": "sweep_m_16k",
+      "grid": [
+        32,
+        32,
+        16
+      ],
+      "p": 16384,
+      "m": 4096,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 16384,
+          "m": 4096,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 105.0625,
+          "stages": {
+            "stage1_grid_s": 0.0008315840386785567,
+            "stage2_cholesky_s": 0.015651082969270647,
+            "stage3_boost_s": 35.547735916043166,
+            "stage4_cg_s": 2.2586990820709616
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 107.8125,
+          "prec_nnz": 1000734,
+          "stage2_rss_mb": 170.71875,
+          "stage3_per_step_s": [
+            7.234082667040639,
+            7.93983325001318,
+            9.709151457995176,
+            10.664668540994171
+          ],
+          "stage4_per_step_s": [
+            0.5561292500351556,
+            0.5629140410455875,
+            0.612230291008018,
+            0.5274254999822006
+          ],
+          "forward_s": 0.011869500915054232,
+          "h_nnz_per_step": [
+            25360,
+            37982,
+            42516,
+            46003
+          ],
+          "h_nnz": 151861,
+          "cg_iters_per_step": [
+            109.6,
+            100.86,
+            92.77,
+            81.27
+          ],
+          "cg_iters": 96.12499999999999,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 395.109375,
+          "stage4_rss_mb": 395.109375,
+          "peak_self_rss_mb": 395.109375,
+          "post_scores": {
+            "rmse": 0.862157208564209,
+            "crps": 0.48919787621336874,
+            "coverage90": 0.81658935546875,
+            "rms_std": 0.7333377787523205,
+            "spread_ratio": 0.7343029839298845
+          },
+          "total_time_s": 37.82291766512208,
+          "peak_tree_rss_mb": 395.109375
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 16384,
+          "m": 4096,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 105.265625,
+          "stages": {
+            "stage1_grid_s": 0.0007711250218562782,
+            "stage2_cholesky_s": 0.005918749957345426,
+            "stage3_boost_s": 36.33239403995685,
+            "stage4_cg_s": 0.4407600830309093
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 107.125,
+          "prec_nnz": 198816,
+          "stage2_rss_mb": 123.546875,
+          "stage3_per_step_s": [
+            7.639676165999845,
+            8.290381458005868,
+            9.78249379096087,
+            10.61984262499027
+          ],
+          "stage4_per_step_s": [
+            0.09028875001240522,
+            0.1066142920171842,
+            0.11797716602450237,
+            0.12587987497681752
+          ],
+          "forward_s": 0.012124125030823052,
+          "h_nnz_per_step": [
+            25360,
+            37982,
+            42528,
+            46069
+          ],
+          "h_nnz": 151939,
+          "cg_iters_per_step": [
+            15.0,
+            17.0,
+            17.72,
+            18.08
+          ],
+          "cg_iters": 16.95,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 288.53125,
+          "stage4_rss_mb": 289.9375,
+          "peak_self_rss_mb": 289.9375,
+          "post_scores": {
+            "rmse": 0.8591478398428182,
+            "crps": 0.4872069422016103,
+            "coverage90": 0.8175048828125,
+            "rms_std": 0.7331720860530676,
+            "spread_ratio": 0.7341370731490655
+          },
+          "total_time_s": 36.779843997966964,
+          "peak_tree_rss_mb": 302.703125
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 16384,
+          "m": 4096,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 105.09375,
+          "stages": {
+            "stage1_grid_s": 0.0007893330184742808,
+            "stage2_cholesky_s": 0.0056454589939676225,
+            "stage3_boost_s": 0.23123087594285607,
+            "stage4_cg_s": 0.4214371670386754
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 106.890625,
+          "prec_nnz": 198816,
+          "stage2_rss_mb": 123.640625,
+          "stage3_per_step_s": [
+            0.04195483302464709,
+            0.06864833395229653,
+            0.06076716701500118,
+            0.059860541950911283
+          ],
+          "stage4_per_step_s": [
+            0.08683129196288064,
+            0.10232837504008785,
+            0.11258558300323784,
+            0.11969191703246906
+          ],
+          "forward_s": 0.011442958959378302,
+          "h_nnz_per_step": [
+            25019,
+            13833,
+            6171,
+            3194
+          ],
+          "h_nnz": 48217,
+          "cg_iters_per_step": [
+            17.0,
+            19.08,
+            19.32,
+            19.48
+          ],
+          "cg_iters": 18.72,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 270.84375,
+          "stage4_rss_mb": 271.0,
+          "peak_self_rss_mb": 271.0,
+          "post_scores": {
+            "rmse": 0.8287738538527628,
+            "crps": 0.4651992761085202,
+            "coverage90": 0.867919921875,
+            "rms_std": 0.7967202797508771,
+            "spread_ratio": 0.7977689077656428
+          },
+          "total_time_s": 0.6591028349939734,
+          "peak_tree_rss_mb": 275.890625
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 16384,
+          "m": 4096,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 105.203125,
+          "stages": {
+            "stage1_grid_s": 0.025624333997257054,
+            "stage2_cholesky_s": 0.5545097500435077,
+            "stage3_boost_s": 189.63181704102317,
+            "stage4_cg_s": 40.553731499938294
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "stage1_rss_mb": 113.78125,
+          "c_nnz": 198816,
+          "prec_nnz": 1000734,
+          "stage2_rss_mb": 177.484375,
+          "stage3_per_step_s": [
+            37.25276445801137,
+            41.638120290997904,
+            60.032877125020605,
+            50.70805516699329
+          ],
+          "stage4_per_step_s": [
+            9.957222332945094,
+            10.372178582998458,
+            10.527038124972023,
+            9.69729245902272
+          ],
+          "forward_s": 0.011626249004621059,
+          "h_nnz_per_step": [
+            25360,
+            37996,
+            42642,
+            46327
+          ],
+          "h_nnz": 152325,
+          "cg_iters_per_step": [
+            134.7,
+            122.3,
+            106.03,
+            86.54
+          ],
+          "cg_iters": 112.3925,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 214.234375,
+          "stage4_rss_mb": 214.234375,
+          "peak_self_rss_mb": 214.234375,
+          "post_scores": {
+            "rmse": 0.8548072797520093,
+            "crps": 0.4844351267328266,
+            "coverage90": 0.82159423828125,
+            "rms_std": 0.7331600089090331,
+            "spread_ratio": 0.7341249801093247
+          },
+          "total_time_s": 230.76568262500223,
+          "peak_tree_rss_mb": 964.515625
+        }
+      },
+      "input_arrays_mb": 28.1875,
+      "prior_scores": {
+        "rmse": 0.9735247228302598,
+        "crps": 0.5474525899944113,
+        "coverage90": 0.89349365234375,
+        "rms_std": 0.9986855491552025,
+        "spread_ratio": 1.0
+      }
+    },
+    {
+      "sweep": "sweep_m_16k",
+      "grid": [
+        32,
+        32,
+        16
+      ],
+      "p": 16384,
+      "m": 16384,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 16384,
+          "m": 16384,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 160.34375,
+          "stages": {
+            "stage1_grid_s": 0.0009035409893840551,
+            "stage2_cholesky_s": 0.0163586669950746,
+            "stage3_boost_s": 141.63804316800088,
+            "stage4_cg_s": 2.5745140000944957
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 163.15625,
+          "prec_nnz": 1000734,
+          "stage2_rss_mb": 223.46875,
+          "stage3_per_step_s": [
+            30.747643542010337,
+            32.945260584005155,
+            38.76932700001635,
+            39.17581204196904
+          ],
+          "stage4_per_step_s": [
+            0.6003575410577469,
+            0.6405872500035912,
+            0.6639855420216918,
+            0.6695836670114659
+          ],
+          "forward_s": 0.04476324998540804,
+          "h_nnz_per_step": [
+            101517,
+            154134,
+            156068,
+            177103
+          ],
+          "h_nnz": 588822,
+          "cg_iters_per_step": [
+            99.39,
+            88.23,
+            77.56,
+            64.75
+          ],
+          "cg_iters": 82.4825,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 549.90625,
+          "stage4_rss_mb": 551.921875,
+          "peak_self_rss_mb": 551.9375,
+          "post_scores": {
+            "rmse": 0.8923101557393629,
+            "crps": 0.5068172378887343,
+            "coverage90": 0.7919921875,
+            "rms_std": 0.713575492200576,
+            "spread_ratio": 0.7145146866340424
+          },
+          "total_time_s": 144.22981937607983,
+          "peak_tree_rss_mb": 552.109375
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 16384,
+          "m": 16384,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 161.578125,
+          "stages": {
+            "stage1_grid_s": 0.0008449580054730177,
+            "stage2_cholesky_s": 0.0057142500299960375,
+            "stage3_boost_s": 138.6843353760196,
+            "stage4_cg_s": 1.0132027089130133
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 163.9375,
+          "prec_nnz": 198816,
+          "stage2_rss_mb": 180.09375,
+          "stage3_per_step_s": [
+            29.580463292018976,
+            31.332359125022776,
+            38.02669533400331,
+            39.74481762497453
+          ],
+          "stage4_per_step_s": [
+            0.14858633297262713,
+            0.21632720896741375,
+            0.27944025001488626,
+            0.3688489169580862
+          ],
+          "forward_s": 0.04837462503928691,
+          "h_nnz_per_step": [
+            101517,
+            154121,
+            156215,
+            176348
+          ],
+          "h_nnz": 588201,
+          "cg_iters_per_step": [
+            23.24,
+            27.28,
+            29.2,
+            30.36
+          ],
+          "cg_iters": 27.52,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 432.703125,
+          "stage4_rss_mb": 441.421875,
+          "peak_self_rss_mb": 441.421875,
+          "post_scores": {
+            "rmse": 0.8995602831426981,
+            "crps": 0.5115048717459365,
+            "coverage90": 0.7852783203125,
+            "rms_std": 0.7132656768929921,
+            "spread_ratio": 0.7142044635534681
+          },
+          "total_time_s": 139.70409729296807,
+          "peak_tree_rss_mb": 454.125
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 16384,
+          "m": 16384,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 161.625,
+          "stages": {
+            "stage1_grid_s": 0.0008835410117171705,
+            "stage2_cholesky_s": 0.005837416974827647,
+            "stage3_boost_s": 0.9521964160376228,
+            "stage4_cg_s": 0.8487811269587837
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 198816,
+          "stage1_rss_mb": 164.640625,
+          "prec_nnz": 198816,
+          "stage2_rss_mb": 180.75,
+          "stage3_per_step_s": [
+            0.14758745802100748,
+            0.24068591702962294,
+            0.22283758298726752,
+            0.3410854579997249
+          ],
+          "stage4_per_step_s": [
+            0.16044970898656175,
+            0.21759104199009016,
+            0.22785183397354558,
+            0.24288854200858623
+          ],
+          "forward_s": 0.04488829296315089,
+          "h_nnz_per_step": [
+            100358,
+            44125,
+            28543,
+            18349
+          ],
+          "h_nnz": 191375,
+          "cg_iters_per_step": [
+            26.8,
+            31.72,
+            32.16,
+            32.52
+          ],
+          "cg_iters": 30.799999999999997,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 367.3125,
+          "stage4_rss_mb": 373.859375,
+          "peak_self_rss_mb": 373.859375,
+          "post_scores": {
+            "rmse": 0.8659569372165143,
+            "crps": 0.48970100523795235,
+            "coverage90": 0.83367919921875,
+            "rms_std": 0.7683369124535236,
+            "spread_ratio": 0.7693481828223779
+          },
+          "total_time_s": 1.8076985009829514,
+          "peak_tree_rss_mb": 378.78125
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 16384,
+          "m": 16384,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 161.015625,
+          "stages": {
+            "stage1_grid_s": 0.02386141603346914,
+            "stage2_cholesky_s": 0.5673407920403406,
+            "stage3_boost_s": 1139.3036799877882,
+            "stage4_cg_s": 43.05803816608386
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": true,
+            "stage4": false
+          },
+          "stage1_rss_mb": 169.46875,
+          "c_nnz": 198816,
+          "prec_nnz": 1000734,
+          "stage2_rss_mb": 235.765625,
+          "stage3_per_step_s": [
+            400.68894924223423,
+            223.56092800199986,
+            241.86681599915028,
+            273.18698674440384
+          ],
+          "stage4_per_step_s": [
+            9.645767500041984,
+            10.87539220805047,
+            11.453548917023,
+            11.083329540968407
+          ],
+          "forward_s": 0.04549308295827359,
+          "h_nnz_per_step": [
+            101517,
+            154134,
+            156068,
+            177103
+          ],
+          "h_nnz": 588822,
+          "cg_iters_per_step": [
+            115.74,
+            101.16,
+            86.22,
+            69.08
+          ],
+          "cg_iters": 93.05,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 302.171875,
+          "stage4_rss_mb": 310.734375,
+          "peak_self_rss_mb": 310.734375,
+          "total_time_s": 1182.9529203619459,
+          "peak_tree_rss_mb": 1038.390625
+        }
+      },
+      "input_arrays_mb": 75.25,
+      "prior_scores": {
+        "rmse": 0.9735247228302598,
+        "crps": 0.5474525899944113,
+        "coverage90": 0.89349365234375,
+        "rms_std": 0.9986855491552025,
+        "spread_ratio": 1.0
+      }
+    }
+  ],
+  "sweep_m_200k": [
+    {
+      "sweep": "sweep_m_200k",
+      "grid": [
+        100,
+        100,
+        20
+      ],
+      "p": 200000,
+      "m": 256,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 200000,
+          "m": 256,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 227.75,
+          "stages": {
+            "stage1_grid_s": 0.005875667033251375,
+            "stage2_cholesky_s": 0.33496770897181705,
+            "stage3_boost_s": 21.018844291975256,
+            "stage4_cg_s": 125.57308879197808
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 2502440,
+          "stage1_rss_mb": 256.5,
+          "prec_nnz": 12916086,
+          "stage2_rss_mb": 1043.609375,
+          "stage3_per_step_s": [
+            5.285442834021524,
+            4.917286542011425,
+            5.05416720797075,
+            5.761947707971558
+          ],
+          "stage4_per_step_s": [
+            33.358300457999576,
+            31.866993999981787,
+            30.743127749999985,
+            29.604666583996732
+          ],
+          "forward_s": 0.0025600820081308484,
+          "h_nnz_per_step": [
+            1446,
+            1954,
+            2275,
+            2531
+          ],
+          "h_nnz": 8206,
+          "cg_iters_per_step": [
+            399.89,
+            375.34,
+            361.91,
+            342.91
+          ],
+          "cg_iters": 370.01250000000005,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 2883.609375,
+          "stage4_rss_mb": 2884.03125,
+          "peak_self_rss_mb": 2884.03125,
+          "post_scores": {
+            "rmse": 0.8656495409136743,
+            "crps": 0.4849191359615628,
+            "coverage90": 0.890815,
+            "rms_std": 0.8824907565749474,
+            "spread_ratio": 0.8740907979351178
+          },
+          "total_time_s": 146.9327764599584,
+          "peak_tree_rss_mb": 2884.03125
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 200000,
+          "m": 256,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 227.890625,
+          "stages": {
+            "stage1_grid_s": 0.0052541249897331,
+            "stage2_cholesky_s": 0.06577566702617332,
+            "stage3_boost_s": 21.442767876025755,
+            "stage4_cg_s": 3.1463644559844397
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 2502440,
+          "stage1_rss_mb": 256.625,
+          "prec_nnz": 2502440,
+          "stage2_rss_mb": 449.859375,
+          "stage3_per_step_s": [
+            5.563716584001668,
+            4.909537957981229,
+            4.9739716250333,
+            5.995541709009558
+          ],
+          "stage4_per_step_s": [
+            0.6529308740282431,
+            0.7236684159724973,
+            0.8309050409588963,
+            0.938860125024803
+          ],
+          "forward_s": 0.002107707958202809,
+          "h_nnz_per_step": [
+            1446,
+            1954,
+            2275,
+            2530
+          ],
+          "h_nnz": 8205,
+          "cg_iters_per_step": [
+            6.0,
+            7.16,
+            8.4,
+            9.0
+          ],
+          "cg_iters": 7.640000000000001,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 1624.96875,
+          "stage4_rss_mb": 1624.96875,
+          "peak_self_rss_mb": 1624.96875,
+          "post_scores": {
+            "rmse": 0.8656286572186181,
+            "crps": 0.4849039116261413,
+            "coverage90": 0.890795,
+            "rms_std": 0.882495214648463,
+            "spread_ratio": 0.8740952135746104
+          },
+          "total_time_s": 24.6601621240261,
+          "peak_tree_rss_mb": 1624.96875
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 200000,
+          "m": 256,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 227.4375,
+          "stages": {
+            "stage1_grid_s": 0.005500375002156943,
+            "stage2_cholesky_s": 0.06297666596947238,
+            "stage3_boost_s": 0.19572029099799693,
+            "stage4_cg_s": 3.5225664579775184
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 2502440,
+          "stage1_rss_mb": 256.171875,
+          "prec_nnz": 2502440,
+          "stage2_rss_mb": 449.03125,
+          "stage3_per_step_s": [
+            0.05174045800231397,
+            0.042136707983445376,
+            0.04266658297274262,
+            0.05917654203949496
+          ],
+          "stage4_per_step_s": [
+            0.6760212509543635,
+            0.8060605830396526,
+            0.9723824160173535,
+            1.0681022079661489
+          ],
+          "forward_s": 0.0023751260596327484,
+          "h_nnz_per_step": [
+            1281,
+            1344,
+            1240,
+            860
+          ],
+          "h_nnz": 4725,
+          "cg_iters_per_step": [
+            6.2,
+            8.24,
+            10.0,
+            11.0
+          ],
+          "cg_iters": 8.86,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 1617.453125,
+          "stage4_rss_mb": 1619.015625,
+          "peak_self_rss_mb": 1619.015625,
+          "post_scores": {
+            "rmse": 0.8678119924509414,
+            "crps": 0.48601466934179405,
+            "coverage90": 0.89566,
+            "rms_std": 0.8962177937977127,
+            "spread_ratio": 0.8876871748149169
+          },
+          "total_time_s": 3.7867637899471447,
+          "peak_tree_rss_mb": 1622.1875
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 200000,
+          "m": 256,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 228.375,
+          "stages": {
+            "stage1_grid_s": 0.34694225003477186,
+            "stage2_cholesky_s": 6.775946791982278,
+            "stage3_boost_s": 393.7193734149914,
+            "stage4_cg_s": 1683.3846338373842
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": true
+          },
+          "stage1_rss_mb": 335.46875,
+          "c_nnz": 2502440,
+          "prec_nnz": 12916086,
+          "stage2_rss_mb": 1134.53125,
+          "stage3_per_step_s": [
+            108.09183820802718,
+            88.76948504097527,
+            91.98081254097633,
+            104.87723762501264
+          ],
+          "stage4_per_step_s": [
+            443.0126130069839,
+            436.57849750015885,
+            414.6783279097872,
+            389.11519542045426
+          ],
+          "forward_s": 0.0023529589525423944,
+          "h_nnz_per_step": [
+            1446,
+            1954,
+            2275,
+            2531
+          ],
+          "h_nnz": 8206,
+          "cg_iters_per_step": [
+            500.0,
+            485.7,
+            452.2,
+            415.9
+          ],
+          "cg_iters": 463.45000000000005,
+          "cg_conv_per_step": [
+            false,
+            false,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            10,
+            4,
+            0,
+            0
+          ],
+          "cg_all_conv": false,
+          "stage3_rss_mb": 1174.03125,
+          "stage4_rss_mb": 1174.03125,
+          "peak_self_rss_mb": 1174.03125,
+          "total_time_s": 2084.2268962943926,
+          "peak_tree_rss_mb": 3154.296875
+        }
+      },
+      "input_arrays_mb": 153.568359375,
+      "prior_scores": {
+        "rmse": 1.0141803386072994,
+        "crps": 0.5693002891766012,
+        "coverage90": 0.88191,
+        "rms_std": 1.0096099383035182,
+        "spread_ratio": 1.0
+      }
+    },
+    {
+      "sweep": "sweep_m_200k",
+      "grid": [
+        100,
+        100,
+        20
+      ],
+      "p": 200000,
+      "m": 1024,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 200000,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 230.796875,
+          "stages": {
+            "stage1_grid_s": 0.005710999947041273,
+            "stage2_cholesky_s": 0.22662808297900483,
+            "stage3_boost_s": 84.0302186650224,
+            "stage4_cg_s": 112.77759979094844
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 2502440,
+          "stage1_rss_mb": 259.421875,
+          "prec_nnz": 12916086,
+          "stage2_rss_mb": 1047.0625,
+          "stage3_per_step_s": [
+            20.334714249998797,
+            19.165559291024692,
+            22.438124415988568,
+            22.091820708010346
+          ],
+          "stage4_per_step_s": [
+            30.996065540937707,
+            28.8374194590142,
+            27.38140333298361,
+            25.562711458012927
+          ],
+          "forward_s": 0.0044230829807929695,
+          "h_nnz_per_step": [
+            5792,
+            8905,
+            10378,
+            10890
+          ],
+          "h_nnz": 35965,
+          "cg_iters_per_step": [
+            373.62,
+            343.09,
+            319.15,
+            292.93
+          ],
+          "cg_iters": 332.19750000000005,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 2857.640625,
+          "stage4_rss_mb": 2857.640625,
+          "peak_self_rss_mb": 2857.640625,
+          "post_scores": {
+            "rmse": 0.8686862497920664,
+            "crps": 0.48723086240687,
+            "coverage90": 0.860155,
+            "rms_std": 0.8113021905460521,
+            "spread_ratio": 0.8035798378820543
+          },
+          "total_time_s": 197.0401575388969,
+          "peak_tree_rss_mb": 2857.640625
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 200000,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 230.890625,
+          "stages": {
+            "stage1_grid_s": 0.0053172080079093575,
+            "stage2_cholesky_s": 0.06818358297459781,
+            "stage3_boost_s": 83.93874249997316,
+            "stage4_cg_s": 3.7875372910057195
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 2502440,
+          "stage1_rss_mb": 259.609375,
+          "prec_nnz": 2502440,
+          "stage2_rss_mb": 452.875,
+          "stage3_per_step_s": [
+            19.555286874994636,
+            18.74708900001133,
+            22.66519024997251,
+            22.971176374994684
+          ],
+          "stage4_per_step_s": [
+            0.8106668750406243,
+            0.9583516659913585,
+            1.0228909580036998,
+            0.9956277919700369
+          ],
+          "forward_s": 0.003543166967574507,
+          "h_nnz_per_step": [
+            5792,
+            8905,
+            10378,
+            10895
+          ],
+          "h_nnz": 35970,
+          "cg_iters_per_step": [
+            8.0,
+            10.0,
+            10.0,
+            10.04
+          ],
+          "cg_iters": 9.51,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 1620.421875,
+          "stage4_rss_mb": 1624.59375,
+          "peak_self_rss_mb": 1624.59375,
+          "post_scores": {
+            "rmse": 0.8686972114310696,
+            "crps": 0.487258704646512,
+            "coverage90": 0.86012,
+            "rms_std": 0.8112202119456665,
+            "spread_ratio": 0.8034986395922245
+          },
+          "total_time_s": 87.79978058196139,
+          "peak_tree_rss_mb": 1624.59375
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 200000,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 231.125,
+          "stages": {
+            "stage1_grid_s": 0.005570582987274975,
+            "stage2_cholesky_s": 0.06708379200426862,
+            "stage3_boost_s": 0.25788441696204245,
+            "stage4_cg_s": 4.172216166974977
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 2502440,
+          "stage1_rss_mb": 259.90625,
+          "prec_nnz": 2502440,
+          "stage2_rss_mb": 452.6875,
+          "stage3_per_step_s": [
+            0.06314595800358802,
+            0.06265783298294991,
+            0.06712341698585078,
+            0.06495720898965374
+          ],
+          "stage4_per_step_s": [
+            0.877486040990334,
+            1.0510021669906564,
+            1.124530125001911,
+            1.1191978339920752
+          ],
+          "forward_s": 0.0037680419627577066,
+          "h_nnz_per_step": [
+            5097,
+            4721,
+            2563,
+            1690
+          ],
+          "h_nnz": 14071,
+          "cg_iters_per_step": [
+            9.0,
+            11.84,
+            12.0,
+            12.04
+          ],
+          "cg_iters": 11.22,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 1628.484375,
+          "stage4_rss_mb": 1628.484375,
+          "peak_self_rss_mb": 1628.484375,
+          "post_scores": {
+            "rmse": 0.8590254007368162,
+            "crps": 0.4811980577704527,
+            "coverage90": 0.88598,
+            "rms_std": 0.8605657243517807,
+            "spread_ratio": 0.8523744583951088
+          },
+          "total_time_s": 4.502754958928563,
+          "peak_tree_rss_mb": 1629.015625
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 200000,
+          "m": 1024,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 232.140625,
+          "stages": {
+            "stage1_grid_s": 0.3365274160169065,
+            "stage2_cholesky_s": 6.688151624985039,
+            "stage3_boost_s": 1713.331982656382,
+            "stage4_cg_s": 1489.9121224065893
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": true,
+            "stage4": true
+          },
+          "stage1_rss_mb": 340.171875,
+          "c_nnz": 2502440,
+          "prec_nnz": 12916086,
+          "stage2_rss_mb": 1138.296875,
+          "stage3_per_step_s": [
+            427.18621332757175,
+            383.53410732839257,
+            446.76542000006884,
+            455.84624200034887
+          ],
+          "stage4_per_step_s": [
+            431.96594158600783,
+            387.94434332987294,
+            359.9036104104016,
+            310.09822708030697
+          ],
+          "forward_s": 0.00409687397768721,
+          "h_nnz_per_step": [
+            5792,
+            8905,
+            10378,
+            10890
+          ],
+          "h_nnz": 35965,
+          "cg_iters_per_step": [
+            489.9,
+            428.3,
+            387.9,
+            325.3
+          ],
+          "cg_iters": 407.84999999999997,
+          "cg_conv_per_step": [
+            false,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": false,
+          "stage3_rss_mb": 1185.296875,
+          "stage4_rss_mb": 1186.859375,
+          "peak_self_rss_mb": 1186.859375,
+          "total_time_s": 3210.2687841039733,
+          "peak_tree_rss_mb": 3149.75
+        }
+      },
+      "input_arrays_mb": 156.509765625,
+      "prior_scores": {
+        "rmse": 1.0141803386072994,
+        "crps": 0.5693002891766012,
+        "coverage90": 0.88191,
+        "rms_std": 1.0096099383035182,
+        "spread_ratio": 1.0
+      }
+    },
+    {
+      "sweep": "sweep_m_200k",
+      "grid": [
+        100,
+        100,
+        20
+      ],
+      "p": 200000,
+      "m": 4096,
+      "n_ens": 100,
+      "n_steps": 4,
+      "alphas": [
+        15.0,
+        7.5,
+        3.75,
+        1.875
+      ],
+      "methods": {
+        "rust_main": {
+          "method": "rust_main",
+          "p": 200000,
+          "m": 4096,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 245.515625,
+          "stages": {
+            "stage1_grid_s": 0.005759249965194613,
+            "stage2_cholesky_s": 0.3050099579850212,
+            "stage3_boost_s": 348.0318153320113,
+            "stage4_cg_s": 95.50585579004837
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 2502440,
+          "stage1_rss_mb": 274.265625,
+          "prec_nnz": 12916086,
+          "stage2_rss_mb": 1063.0625,
+          "stage3_per_step_s": [
+            82.02412912499858,
+            85.13102220802102,
+            90.85271395801101,
+            90.02395004098071
+          ],
+          "stage4_per_step_s": [
+            27.69762150006136,
+            25.27395666600205,
+            22.812040291028097,
+            19.722237332956865
+          ],
+          "forward_s": 0.013223542016930878,
+          "h_nnz_per_step": [
+            23215,
+            38321,
+            43425,
+            44852
+          ],
+          "h_nnz": 149813,
+          "cg_iters_per_step": [
+            333.82,
+            299.97,
+            258.89,
+            217.37
+          ],
+          "cg_iters": 277.5125,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 2800.109375,
+          "stage4_rss_mb": 2800.109375,
+          "peak_self_rss_mb": 2800.109375,
+          "post_scores": {
+            "rmse": 0.8803824900458511,
+            "crps": 0.4975072477846164,
+            "coverage90": 0.800895,
+            "rms_std": 0.7121524171296092,
+            "spread_ratio": 0.705373818255259
+          },
+          "total_time_s": 443.8484403300099,
+          "peak_tree_rss_mb": 2800.109375
+        },
+        "rust_cholesky": {
+          "method": "rust_cholesky",
+          "p": 200000,
+          "m": 4096,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 245.359375,
+          "stages": {
+            "stage1_grid_s": 0.00565166596788913,
+            "stage2_cholesky_s": 0.0661886659800075,
+            "stage3_boost_s": 349.75688675098354,
+            "stage4_cg_s": 5.235133625974413
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 2502440,
+          "stage1_rss_mb": 274.09375,
+          "prec_nnz": 2502440,
+          "stage2_rss_mb": 467.1875,
+          "stage3_per_step_s": [
+            79.09973162499955,
+            86.91819783300161,
+            92.12863745901268,
+            91.6103198339697
+          ],
+          "stage4_per_step_s": [
+            1.151534874981735,
+            1.2400845419615507,
+            1.3149143750197254,
+            1.528599834011402
+          ],
+          "forward_s": 0.015062250080518425,
+          "h_nnz_per_step": [
+            23215,
+            38320,
+            43390,
+            44870
+          ],
+          "h_nnz": 149795,
+          "cg_iters_per_step": [
+            12.0,
+            13.0,
+            13.12,
+            15.0
+          ],
+          "cg_iters": 13.28,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 1658.578125,
+          "stage4_rss_mb": 1658.578125,
+          "peak_self_rss_mb": 1658.578125,
+          "post_scores": {
+            "rmse": 0.8792777938313673,
+            "crps": 0.4971381891852783,
+            "coverage90": 0.801185,
+            "rms_std": 0.7120011646872745,
+            "spread_ratio": 0.7052240055042189
+          },
+          "total_time_s": 355.06386070890585,
+          "peak_tree_rss_mb": 1658.578125
+        },
+        "rust_cholesky_holp": {
+          "method": "rust_cholesky_holp",
+          "p": 200000,
+          "m": 4096,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 245.421875,
+          "stages": {
+            "stage1_grid_s": 0.005905000027269125,
+            "stage2_cholesky_s": 0.06691224995302036,
+            "stage3_boost_s": 0.6131723750731908,
+            "stage4_cg_s": 5.373903165978845
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": false,
+            "stage4": false
+          },
+          "c_nnz": 2502440,
+          "stage1_rss_mb": 274.109375,
+          "prec_nnz": 2502440,
+          "stage2_rss_mb": 467.0,
+          "stage3_per_step_s": [
+            0.10497333301464096,
+            0.16099141701124609,
+            0.16633445804473013,
+            0.1808731670025736
+          ],
+          "stage4_per_step_s": [
+            1.275583208014723,
+            1.347930040967185,
+            1.3890663749771193,
+            1.361323542019818
+          ],
+          "forward_s": 0.0129429170046933,
+          "h_nnz_per_step": [
+            20511,
+            10384,
+            5615,
+            3831
+          ],
+          "h_nnz": 40341,
+          "cg_iters_per_step": [
+            14.0,
+            15.0,
+            15.0,
+            15.04
+          ],
+          "cg_iters": 14.76,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 1663.5625,
+          "stage4_rss_mb": 1666.6875,
+          "peak_self_rss_mb": 1666.6875,
+          "post_scores": {
+            "rmse": 0.869011907806834,
+            "crps": 0.487794129238604,
+            "coverage90": 0.862025,
+            "rms_std": 0.8166885044941105,
+            "spread_ratio": 0.8089148823816255
+          },
+          "total_time_s": 6.0598927910323255,
+          "peak_tree_rss_mb": 1666.6875
+        },
+        "python_main": {
+          "method": "python_main",
+          "p": 200000,
+          "m": 4096,
+          "n_ens": 100,
+          "n_steps": 4,
+          "alphas": [
+            15.0,
+            7.5,
+            3.75,
+            1.875
+          ],
+          "rss_after_load_mb": 245.421875,
+          "stages": {
+            "stage1_grid_s": 0.33469283301383257,
+            "stage2_cholesky_s": 6.7786958329961635,
+            "stage3_boost_s": 6820.856890689582,
+            "stage4_cg_s": 1208.727331667149
+          },
+          "subsampled": {
+            "stage1": false,
+            "stage2": false,
+            "stage3": true,
+            "stage4": true
+          },
+          "stage1_rss_mb": 353.703125,
+          "c_nnz": 2502440,
+          "prec_nnz": 12916086,
+          "stage2_rss_mb": 1152.609375,
+          "stage3_per_step_s": [
+            1686.1190906241536,
+            1670.0587893128395,
+            1807.8143893778324,
+            1656.864621374756
+          ],
+          "stage4_per_step_s": [
+            378.0014895873028,
+            338.7449208297767,
+            269.39135499997064,
+            222.58956625009887
+          ],
+          "forward_s": 0.014365374925546348,
+          "h_nnz_per_step": [
+            23215,
+            38321,
+            43425,
+            44852
+          ],
+          "h_nnz": 149813,
+          "cg_iters_per_step": [
+            423.2,
+            355.3,
+            272.9,
+            215.5
+          ],
+          "cg_iters": 316.725,
+          "cg_conv_per_step": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "cg_unconv_per_step": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cg_all_conv": true,
+          "stage3_rss_mb": 1203.640625,
+          "stage4_rss_mb": 1207.453125,
+          "peak_self_rss_mb": 1207.453125,
+          "total_time_s": 8036.697611022741,
+          "peak_tree_rss_mb": 3168.65625
+        }
+      },
+      "input_arrays_mb": 168.275390625,
+      "prior_scores": {
+        "rmse": 1.0141803386072994,
+        "crps": 0.5693002891766012,
+        "coverage90": 0.88191,
+        "rms_std": 1.0096099383035182,
+        "spread_ratio": 1.0
+      }
+    }
+  ]
+}

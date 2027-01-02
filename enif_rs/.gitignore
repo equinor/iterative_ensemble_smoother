@@ -1,0 +1,12 @@
+# Rust build artifacts
+target/
+
+# Local Julia runtime caches
+benchmarks/julia_env/pyjuliapkg/
+benchmarks/julia_env/LocalPreferences.toml
+benchmarks/julia_env/lock.pid
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
